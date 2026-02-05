@@ -1,0 +1,11 @@
+# Shadow Operator Dependencies
+# Install with: pip install -r requirements.txt
+
+# AI & LLM
+google-generativeai>=0.8.0
+
+# Browser Automation
+playwright>=1.40.0
+
+# Utilities
+python-dotenv>=1.0.0

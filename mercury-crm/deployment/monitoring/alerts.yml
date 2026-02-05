@@ -1,0 +1,33 @@
+groups:
+- name: mercury_alerts
+  rules:
+  
+  # 1. High Ban Rate Alert
+  - alert: HighBanRate
+    expr: rate(account_status_banned_total[1h]) / rate(messages_sent_total[1h]) > 0.05
+    for: 5m
+    labels:
+      severity: critical
+    annotations:
+      summary: "High ban rate detected (>5%)"
+      description: "More than 5% of active accounts were banned in the last hour. Pausing campaigns."
+
+  # 2. Proxy Failure Alert
+  - alert: ProxyFailureSpike
+    expr: rate(proxy_connection_errors_total[5m]) > 10
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: "Proxy connection failures detected"
+      description: "Multiple proxies are failing to connect. Check provider status."
+
+  # 3. Rate Limit Hits
+  - alert: RateLimitBreach
+    expr: rate(rate_limit_hits_total[1m]) > 100
+    for: 1m
+    labels:
+      severity: warning
+    annotations:
+      summary: "Excessive Rate Limit Hits"
+      description: "System is being throttled significantly."

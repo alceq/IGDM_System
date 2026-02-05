@@ -1,0 +1,7 @@
+# Exclude node_modules due to GitHub 100MB limit (User: Run npm install to restore)
+node_modules/
+mercury-crm/frontend/node_modules/
+prospecting-api/node_modules/
+
+# Keep secrets as requested
+# .env -> Included

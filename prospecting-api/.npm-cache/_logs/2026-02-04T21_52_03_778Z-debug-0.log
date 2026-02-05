@@ -1,0 +1,1472 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Applications/Shadow Operator/prospecting-api/.npmrc
+5 silly config load:file:/Users/angellalcequiez/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @prisma/client
+8 verbose argv "install" "--cache" "./.npm-cache" "@prisma/client"
+9 verbose logfile logs-max:10 dir:/Applications/Shadow Operator/prospecting-api/.npm-cache/_logs/2026-02-04T21_52_03_778Z-
+10 verbose logfile /Applications/Shadow Operator/prospecting-api/.npm-cache/_logs/2026-02-04T21_52_03_778Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest bcryptjs@^2.4.3
+15 silly packumentCache full:https://registry.npmjs.org/bcryptjs cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+17 http fetch GET 200 https://registry.npmjs.org/bcryptjs 302ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/bcryptjs set size:80409 disposed:false
+19 silly fetch manifest dotenv@^16.0.0
+20 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/dotenv 68ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/dotenv set size:261324 disposed:false
+23 silly fetch manifest express@^4.18.0
+24 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/express 59ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/express set size:801222 disposed:false
+27 silly fetch manifest helmet@^7.0.0
+28 silly packumentCache full:https://registry.npmjs.org/helmet cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/helmet 45ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/helmet set size:341488 disposed:false
+31 silly fetch manifest uuid@^9.0.0
+32 silly packumentCache full:https://registry.npmjs.org/uuid cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/uuid 41ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/uuid set size:224608 disposed:false
+35 silly fetch manifest zod@^3.0.0
+36 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/zod 45ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/zod set size:3489329 disposed:false
+39 silly fetch manifest @prisma/client@*
+40 silly packumentCache full:https://registry.npmjs.org/@prisma%2fclient cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@prisma%2fclient 1031ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/@prisma%2fclient set size:undefined disposed:false
+43 silly fetch manifest prisma@^6.0.0
+44 silly packumentCache full:https://registry.npmjs.org/prisma cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/prisma 99ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/prisma set size:42337317 disposed:false
+47 silly fetch manifest typescript@^5.0.0
+48 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/typescript 86ms (cache revalidated)
+50 silly packumentCache full:https://registry.npmjs.org/typescript set size:15204797 disposed:false
+51 silly fetch manifest @types/express@^4.17.0
+52 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress 75ms (cache revalidated)
+54 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress set size:111364 disposed:false
+55 silly fetch manifest @types/node@^20.0.0
+56 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 65ms (cache revalidated)
+58 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10819254 disposed:false
+59 silly fetch manifest @types/uuid@^9.0.0
+60 silly packumentCache full:https://registry.npmjs.org/@types%2fuuid cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/@types%2fuuid 58ms (cache revalidated)
+62 silly packumentCache full:https://registry.npmjs.org/@types%2fuuid set size:118952 disposed:false
+63 silly placeDep ROOT @prisma/client@7.3.0 OK for: prospecting-api@1.0.0 want: *
+64 silly placeDep ROOT @types/express@4.17.25 REPLACE for: prospecting-api@1.0.0 want: ^4.17.0
+65 silly placeDep ROOT @types/node@20.19.31 REPLACE for: prospecting-api@1.0.0 want: ^20.0.0
+66 silly placeDep ROOT @types/uuid@9.0.8 REPLACE for: prospecting-api@1.0.0 want: ^9.0.0
+67 silly placeDep ROOT bcryptjs@2.4.3 REPLACE for: prospecting-api@1.0.0 want: ^2.4.3
+68 silly placeDep ROOT dotenv@16.6.1 REPLACE for: prospecting-api@1.0.0 want: ^16.0.0
+69 silly placeDep ROOT express@4.22.1 REPLACE for: prospecting-api@1.0.0 want: ^4.18.0
+70 silly placeDep ROOT helmet@7.2.0 REPLACE for: prospecting-api@1.0.0 want: ^7.0.0
+71 silly placeDep ROOT prisma@6.19.2 REPLACE for: prospecting-api@1.0.0 want: ^6.0.0
+72 silly placeDep ROOT uuid@9.0.1 REPLACE for: prospecting-api@1.0.0 want: ^9.0.0
+73 silly placeDep ROOT zod@3.25.76 REPLACE for: prospecting-api@1.0.0 want: ^3.0.0
+74 silly fetch manifest @prisma/client-runtime-utils@7.3.0
+75 silly packumentCache full:https://registry.npmjs.org/@prisma%2fclient-runtime-utils cache-miss
+76 silly fetch manifest @types/qs@*
+77 silly packumentCache full:https://registry.npmjs.org/@types%2fqs cache-miss
+78 silly fetch manifest @types/serve-static@^1
+79 silly packumentCache full:https://registry.npmjs.org/@types%2fserve-static cache-miss
+80 silly fetch manifest @types/express-serve-static-core@^4.17.33
+81 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress-serve-static-core cache-miss
+82 silly fetch manifest undici-types@~6.21.0
+83 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+84 silly fetch manifest qs@~6.14.0
+85 silly packumentCache full:https://registry.npmjs.org/qs cache-miss
+86 silly fetch manifest etag@~1.8.1
+87 silly packumentCache full:https://registry.npmjs.org/etag cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/@prisma%2fclient-runtime-utils 102ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/@prisma%2fclient-runtime-utils set size:undefined disposed:false
+90 silly fetch manifest send@~0.19.0
+91 silly packumentCache full:https://registry.npmjs.org/send cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/send 43ms (cache revalidated)
+93 silly packumentCache full:https://registry.npmjs.org/send set size:152810 disposed:false
+94 silly fetch manifest debug@2.6.9
+95 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/undici-types 181ms (cache revalidated)
+97 silly packumentCache full:https://registry.npmjs.org/undici-types set size:167447 disposed:false
+98 silly fetch manifest fresh@~0.5.2
+99 silly packumentCache full:https://registry.npmjs.org/fresh cache-miss
+100 http fetch GET 200 https://registry.npmjs.org/etag 188ms (cache revalidated)
+101 silly packumentCache full:https://registry.npmjs.org/etag set size:30032 disposed:false
+102 silly fetch manifest accepts@~1.3.8
+103 silly packumentCache full:https://registry.npmjs.org/accepts cache-miss
+104 http fetch GET 200 https://registry.npmjs.org/debug 50ms (cache revalidated)
+105 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+106 silly fetch manifest methods@~1.1.2
+107 silly packumentCache full:https://registry.npmjs.org/methods cache-miss
+108 http fetch GET 200 https://registry.npmjs.org/qs 200ms (cache revalidated)
+109 silly packumentCache full:https://registry.npmjs.org/qs set size:268000 disposed:false
+110 silly fetch manifest type-is@~1.6.18
+111 silly packumentCache full:https://registry.npmjs.org/type-is cache-miss
+112 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress-serve-static-core 203ms (cache revalidated)
+113 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress-serve-static-core set size:264345 disposed:false
+114 silly fetch manifest parseurl@~1.3.3
+115 silly packumentCache full:https://registry.npmjs.org/parseurl cache-miss
+116 http fetch GET 200 https://registry.npmjs.org/@types%2fqs 206ms (cache revalidated)
+117 silly packumentCache full:https://registry.npmjs.org/@types%2fqs set size:79370 disposed:false
+118 silly fetch manifest statuses@~2.0.1
+119 silly packumentCache full:https://registry.npmjs.org/statuses cache-miss
+120 http fetch GET 200 https://registry.npmjs.org/fresh 56ms (cache revalidated)
+121 silly packumentCache full:https://registry.npmjs.org/fresh set size:25427 disposed:false
+122 silly fetch manifest encodeurl@~2.0.0
+123 silly packumentCache full:https://registry.npmjs.org/encodeurl cache-miss
+124 http fetch GET 200 https://registry.npmjs.org/type-is 51ms (cache revalidated)
+125 silly packumentCache full:https://registry.npmjs.org/type-is set size:86196 disposed:false
+126 silly fetch manifest body-parser@~1.20.3
+127 silly packumentCache full:https://registry.npmjs.org/body-parser cache-miss
+128 http fetch GET 200 https://registry.npmjs.org/accepts 67ms (cache revalidated)
+129 silly packumentCache full:https://registry.npmjs.org/accepts set size:77054 disposed:false
+130 silly fetch manifest escape-html@~1.0.3
+131 silly packumentCache full:https://registry.npmjs.org/escape-html cache-miss
+132 http fetch GET 200 https://registry.npmjs.org/statuses 66ms (cache revalidated)
+133 silly packumentCache full:https://registry.npmjs.org/statuses set size:37117 disposed:false
+134 silly fetch manifest http-errors@~2.0.0
+135 silly packumentCache full:https://registry.npmjs.org/http-errors cache-miss
+136 http fetch GET 200 https://registry.npmjs.org/methods 81ms (cache miss)
+137 silly packumentCache full:https://registry.npmjs.org/methods set size:undefined disposed:false
+138 silly fetch manifest on-finished@~2.4.1
+139 silly packumentCache full:https://registry.npmjs.org/on-finished cache-miss
+140 http fetch GET 200 https://registry.npmjs.org/parseurl 90ms (cache revalidated)
+141 silly packumentCache full:https://registry.npmjs.org/parseurl set size:24148 disposed:false
+142 silly fetch manifest utils-merge@1.0.1
+143 silly packumentCache full:https://registry.npmjs.org/utils-merge cache-miss
+144 http fetch GET 200 https://registry.npmjs.org/body-parser 46ms (cache revalidated)
+145 silly packumentCache full:https://registry.npmjs.org/body-parser set size:216830 disposed:false
+146 silly fetch manifest content-type@~1.0.4
+147 silly packumentCache full:https://registry.npmjs.org/content-type cache-miss
+148 http fetch GET 200 https://registry.npmjs.org/encodeurl 65ms (cache revalidated)
+149 silly packumentCache full:https://registry.npmjs.org/encodeurl set size:12296 disposed:false
+150 silly fetch manifest finalhandler@~1.3.1
+151 silly packumentCache full:https://registry.npmjs.org/finalhandler cache-miss
+152 http fetch GET 200 https://registry.npmjs.org/escape-html 54ms (cache revalidated)
+153 silly packumentCache full:https://registry.npmjs.org/escape-html set size:7345 disposed:false
+154 silly fetch manifest range-parser@~1.2.1
+155 silly packumentCache full:https://registry.npmjs.org/range-parser cache-miss
+156 http fetch GET 200 https://registry.npmjs.org/http-errors 53ms (cache revalidated)
+157 silly packumentCache full:https://registry.npmjs.org/http-errors set size:71987 disposed:false
+158 silly fetch manifest serve-static@~1.16.2
+159 silly packumentCache full:https://registry.npmjs.org/serve-static cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/on-finished 57ms (cache revalidated)
+161 silly packumentCache full:https://registry.npmjs.org/on-finished set size:23212 disposed:false
+162 silly fetch manifest array-flatten@1.1.1
+163 silly packumentCache full:https://registry.npmjs.org/array-flatten cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/utils-merge 64ms (cache miss)
+165 silly packumentCache full:https://registry.npmjs.org/utils-merge set size:undefined disposed:false
+166 silly fetch manifest path-to-regexp@~0.1.12
+167 silly packumentCache full:https://registry.npmjs.org/path-to-regexp cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/content-type 64ms (cache revalidated)
+169 silly packumentCache full:https://registry.npmjs.org/content-type set size:17311 disposed:false
+170 silly fetch manifest setprototypeof@1.2.0
+171 silly packumentCache full:https://registry.npmjs.org/setprototypeof cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/finalhandler 66ms (cache revalidated)
+173 silly packumentCache full:https://registry.npmjs.org/finalhandler set size:79291 disposed:false
+174 silly fetch manifest cookie-signature@~1.0.6
+175 silly packumentCache full:https://registry.npmjs.org/cookie-signature cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/range-parser 64ms (cache revalidated)
+177 silly packumentCache full:https://registry.npmjs.org/range-parser set size:22228 disposed:false
+178 silly fetch manifest merge-descriptors@1.0.3
+179 silly packumentCache full:https://registry.npmjs.org/merge-descriptors cache-miss
+180 http fetch GET 200 https://registry.npmjs.org/serve-static 45ms (cache revalidated)
+181 silly packumentCache full:https://registry.npmjs.org/serve-static set size:150391 disposed:false
+182 silly fetch manifest content-disposition@~0.5.4
+183 silly packumentCache full:https://registry.npmjs.org/content-disposition cache-miss
+184 http fetch GET 200 https://registry.npmjs.org/setprototypeof 44ms (cache revalidated)
+185 silly packumentCache full:https://registry.npmjs.org/setprototypeof set size:14532 disposed:false
+186 silly fetch manifest @prisma/config@6.19.2
+187 silly packumentCache full:https://registry.npmjs.org/@prisma%2fconfig cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/array-flatten 75ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/array-flatten set size:undefined disposed:false
+190 silly fetch manifest @prisma/engines@6.19.2
+191 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines cache-miss
+192 http fetch GET 200 https://registry.npmjs.org/merge-descriptors 48ms (cache revalidated)
+193 silly packumentCache full:https://registry.npmjs.org/merge-descriptors set size:16527 disposed:false
+194 http fetch GET 200 https://registry.npmjs.org/path-to-regexp 64ms (cache revalidated)
+195 silly packumentCache full:https://registry.npmjs.org/path-to-regexp set size:207142 disposed:false
+196 http fetch GET 200 https://registry.npmjs.org/cookie-signature 61ms (cache revalidated)
+197 silly packumentCache full:https://registry.npmjs.org/cookie-signature set size:21777 disposed:false
+198 http fetch GET 200 https://registry.npmjs.org/content-disposition 58ms (cache revalidated)
+199 silly packumentCache full:https://registry.npmjs.org/content-disposition set size:34469 disposed:false
+200 http fetch GET 200 https://registry.npmjs.org/@prisma%2fconfig 69ms (cache revalidated)
+201 silly packumentCache full:https://registry.npmjs.org/@prisma%2fconfig set size:3363837 disposed:false
+202 http fetch GET 200 https://registry.npmjs.org/@prisma%2fengines 122ms (cache revalidated)
+203 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines set size:21358356 disposed:false
+204 http fetch GET 200 https://registry.npmjs.org/@types%2fserve-static 844ms (cache revalidated)
+205 silly packumentCache full:https://registry.npmjs.org/@types%2fserve-static set size:70859 disposed:false
+206 silly placeDep ROOT @prisma/client-runtime-utils@7.3.0 OK for: @prisma/client@7.3.0 want: 7.3.0
+207 silly placeDep ROOT @types/express-serve-static-core@4.19.8 OK for: @types/express@4.17.25 want: ^4.17.33
+208 silly placeDep ROOT @types/qs@6.14.0 OK for: @types/express@4.17.25 want: *
+209 silly placeDep ROOT @types/serve-static@1.15.10 OK for: @types/express@4.17.25 want: ^1
+210 silly fetch manifest @types/send@*
+211 silly packumentCache full:https://registry.npmjs.org/@types%2fsend cache-miss
+212 silly fetch manifest @types/range-parser@*
+213 silly packumentCache full:https://registry.npmjs.org/@types%2frange-parser cache-miss
+214 silly fetch manifest @types/send@<1
+215 silly packumentCache full:https://registry.npmjs.org/@types%2fsend cache-miss
+216 silly fetch manifest @types/http-errors@*
+217 silly packumentCache full:https://registry.npmjs.org/@types%2fhttp-errors cache-miss
+218 http fetch GET 200 https://registry.npmjs.org/@types%2frange-parser 55ms (cache revalidated)
+219 silly packumentCache full:https://registry.npmjs.org/@types%2frange-parser set size:15278 disposed:false
+220 http fetch GET 200 https://registry.npmjs.org/@types%2fhttp-errors 62ms (cache revalidated)
+221 silly packumentCache full:https://registry.npmjs.org/@types%2fhttp-errors set size:48994 disposed:false
+222 http fetch GET 200 https://registry.npmjs.org/@types%2fsend 76ms (cache revalidated)
+223 silly packumentCache full:https://registry.npmjs.org/@types%2fsend set size:29985 disposed:false
+224 http fetch GET 200 https://registry.npmjs.org/@types%2fsend 97ms (cache revalidated)
+225 silly packumentCache full:https://registry.npmjs.org/@types%2fsend set size:29985 disposed:false
+226 silly packumentCache full:https://registry.npmjs.org/@types%2fsend dispose
+227 silly placeDep ROOT @types/range-parser@1.2.7 OK for: @types/express-serve-static-core@4.19.8 want: *
+228 silly placeDep ROOT @types/send@1.2.1 OK for: @types/express-serve-static-core@4.19.8 want: *
+229 silly placeDep ROOT undici-types@6.21.0 OK for: @types/node@20.19.31 want: ~6.21.0
+230 silly placeDep ROOT @types/http-errors@2.0.5 OK for: @types/serve-static@1.15.10 want: *
+231 silly placeDep node_modules/@types/serve-static @types/send@0.17.6 OK for: @types/serve-static@1.15.10 want: <1
+232 silly fetch manifest @types/mime@^1
+233 silly packumentCache full:https://registry.npmjs.org/@types%2fmime cache-miss
+234 http fetch GET 200 https://registry.npmjs.org/@types%2fmime 61ms (cache miss)
+235 silly packumentCache full:https://registry.npmjs.org/@types%2fmime set size:undefined disposed:false
+236 silly placeDep ROOT accepts@1.3.8 OK for: express@4.22.1 want: ~1.3.8
+237 silly placeDep ROOT array-flatten@1.1.1 OK for: express@4.22.1 want: 1.1.1
+238 silly placeDep ROOT body-parser@1.20.4 OK for: express@4.22.1 want: ~1.20.3
+239 silly placeDep ROOT content-disposition@0.5.4 OK for: express@4.22.1 want: ~0.5.4
+240 silly placeDep ROOT content-type@1.0.5 OK for: express@4.22.1 want: ~1.0.4
+241 silly placeDep ROOT cookie-signature@1.0.7 OK for: express@4.22.1 want: ~1.0.6
+242 silly placeDep node_modules/express debug@2.6.9 OK for: express@4.22.1 want: 2.6.9
+243 silly placeDep ROOT encodeurl@2.0.0 OK for: express@4.22.1 want: ~2.0.0
+244 silly placeDep ROOT escape-html@1.0.3 OK for: express@4.22.1 want: ~1.0.3
+245 silly placeDep ROOT etag@1.8.1 OK for: express@4.22.1 want: ~1.8.1
+246 silly placeDep ROOT finalhandler@1.3.2 OK for: express@4.22.1 want: ~1.3.1
+247 silly placeDep ROOT fresh@0.5.2 OK for: express@4.22.1 want: ~0.5.2
+248 silly placeDep ROOT http-errors@2.0.1 OK for: express@4.22.1 want: ~2.0.0
+249 silly placeDep ROOT merge-descriptors@1.0.3 OK for: express@4.22.1 want: 1.0.3
+250 silly placeDep ROOT methods@1.1.2 OK for: express@4.22.1 want: ~1.1.2
+251 silly placeDep ROOT on-finished@2.4.1 OK for: express@4.22.1 want: ~2.4.1
+252 silly placeDep ROOT parseurl@1.3.3 OK for: express@4.22.1 want: ~1.3.3
+253 silly placeDep ROOT path-to-regexp@0.1.12 OK for: express@4.22.1 want: ~0.1.12
+254 silly placeDep ROOT qs@6.14.1 OK for: express@4.22.1 want: ~6.14.0
+255 silly placeDep ROOT range-parser@1.2.1 OK for: express@4.22.1 want: ~1.2.1
+256 silly placeDep ROOT send@0.19.2 OK for: express@4.22.1 want: ~0.19.0
+257 silly placeDep ROOT serve-static@1.16.3 OK for: express@4.22.1 want: ~1.16.2
+258 silly placeDep ROOT setprototypeof@1.2.0 OK for: express@4.22.1 want: 1.2.0
+259 silly placeDep ROOT statuses@2.0.2 OK for: express@4.22.1 want: ~2.0.1
+260 silly placeDep ROOT type-is@1.6.18 OK for: express@4.22.1 want: ~1.6.18
+261 silly placeDep ROOT utils-merge@1.0.1 OK for: express@4.22.1 want: 1.0.1
+262 silly fetch manifest mime-types@~2.1.34
+263 silly packumentCache full:https://registry.npmjs.org/mime-types cache-miss
+264 silly fetch manifest negotiator@0.6.3
+265 silly packumentCache full:https://registry.npmjs.org/negotiator cache-miss
+266 silly fetch manifest bytes@~3.1.2
+267 silly packumentCache full:https://registry.npmjs.org/bytes cache-miss
+268 silly fetch manifest unpipe@~1.0.0
+269 silly packumentCache full:https://registry.npmjs.org/unpipe cache-miss
+270 silly fetch manifest destroy@~1.2.0
+271 silly packumentCache full:https://registry.npmjs.org/destroy cache-miss
+272 silly fetch manifest raw-body@~2.5.3
+273 silly packumentCache full:https://registry.npmjs.org/raw-body cache-miss
+274 silly fetch manifest iconv-lite@~0.4.24
+275 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+276 http fetch GET 200 https://registry.npmjs.org/destroy 45ms (cache miss)
+277 silly packumentCache full:https://registry.npmjs.org/destroy set size:undefined disposed:false
+278 silly fetch manifest http-errors@~2.0.1
+279 silly packumentCache full:https://registry.npmjs.org/http-errors cache-hit
+280 silly fetch manifest content-type@~1.0.5
+281 silly packumentCache full:https://registry.npmjs.org/content-type cache-hit
+282 silly fetch manifest ms@2.0.0
+283 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+284 http fetch GET 200 https://registry.npmjs.org/bytes 78ms (cache revalidated)
+285 silly packumentCache full:https://registry.npmjs.org/bytes set size:37018 disposed:false
+286 silly fetch manifest unpipe@~1.0.0
+287 silly packumentCache full:https://registry.npmjs.org/unpipe cache-miss
+288 http fetch GET 200 https://registry.npmjs.org/iconv-lite 130ms (cache revalidated)
+289 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:120557 disposed:false
+290 silly fetch manifest statuses@~2.0.2
+291 silly packumentCache full:https://registry.npmjs.org/statuses cache-hit
+292 silly fetch manifest inherits@~2.0.4
+293 silly packumentCache full:https://registry.npmjs.org/inherits cache-miss
+294 http fetch GET 200 https://registry.npmjs.org/unpipe 134ms (cache revalidated)
+295 silly packumentCache full:https://registry.npmjs.org/unpipe set size:3609 disposed:false
+296 silly fetch manifest setprototypeof@~1.2.0
+297 silly packumentCache full:https://registry.npmjs.org/setprototypeof cache-hit
+298 silly fetch manifest toidentifier@~1.0.1
+299 silly packumentCache full:https://registry.npmjs.org/toidentifier cache-miss
+300 http fetch GET 200 https://registry.npmjs.org/negotiator 136ms (cache revalidated)
+301 silly packumentCache full:https://registry.npmjs.org/negotiator set size:48046 disposed:false
+302 silly fetch manifest side-channel@^1.1.0
+303 silly packumentCache full:https://registry.npmjs.org/side-channel cache-miss
+304 http fetch GET 200 https://registry.npmjs.org/mime-types 151ms (cache revalidated)
+305 silly packumentCache full:https://registry.npmjs.org/mime-types set size:139110 disposed:false
+306 silly fetch manifest mime@1.6.0
+307 silly packumentCache full:https://registry.npmjs.org/mime cache-miss
+308 http fetch GET 200 https://registry.npmjs.org/raw-body 154ms (cache revalidated)
+309 silly packumentCache full:https://registry.npmjs.org/raw-body set size:117822 disposed:false
+310 silly fetch manifest destroy@1.2.0
+311 silly packumentCache full:https://registry.npmjs.org/destroy cache-miss
+312 http fetch GET 200 https://registry.npmjs.org/ms 110ms (cache revalidated)
+313 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+314 silly fetch manifest mime-types@~2.1.24
+315 silly packumentCache full:https://registry.npmjs.org/mime-types cache-hit
+316 silly fetch manifest media-typer@0.3.0
+317 silly packumentCache full:https://registry.npmjs.org/media-typer cache-miss
+318 http cache https://registry.npmjs.org/unpipe 74ms (cache hit)
+319 silly packumentCache full:https://registry.npmjs.org/unpipe set size:3609 disposed:false
+320 silly packumentCache full:https://registry.npmjs.org/unpipe dispose
+321 http cache https://registry.npmjs.org/destroy 5ms (cache hit)
+322 silly packumentCache full:https://registry.npmjs.org/destroy set size:15738 disposed:false
+323 http fetch GET 200 https://registry.npmjs.org/inherits 69ms (cache revalidated)
+324 silly packumentCache full:https://registry.npmjs.org/inherits set size:12925 disposed:false
+325 http fetch GET 200 https://registry.npmjs.org/side-channel 71ms (cache revalidated)
+326 silly packumentCache full:https://registry.npmjs.org/side-channel set size:24660 disposed:false
+327 http fetch GET 200 https://registry.npmjs.org/media-typer 64ms (cache revalidated)
+328 silly packumentCache full:https://registry.npmjs.org/media-typer set size:20873 disposed:false
+329 http fetch GET 200 https://registry.npmjs.org/mime 70ms (cache miss)
+330 silly packumentCache full:https://registry.npmjs.org/mime set size:undefined disposed:false
+331 http fetch GET 200 https://registry.npmjs.org/toidentifier 90ms (cache revalidated)
+332 silly packumentCache full:https://registry.npmjs.org/toidentifier set size:12006 disposed:false
+333 silly placeDep ROOT mime-types@2.1.35 OK for: accepts@1.3.8 want: ~2.1.34
+334 silly placeDep ROOT negotiator@0.6.3 OK for: accepts@1.3.8 want: 0.6.3
+335 silly fetch manifest mime-db@1.52.0
+336 silly packumentCache full:https://registry.npmjs.org/mime-db cache-miss
+337 http fetch GET 200 https://registry.npmjs.org/mime-db 41ms (cache revalidated)
+338 silly packumentCache full:https://registry.npmjs.org/mime-db set size:164953 disposed:false
+339 silly placeDep ROOT bytes@3.1.2 OK for: body-parser@1.20.4 want: ~3.1.2
+340 silly placeDep node_modules/body-parser debug@2.6.9 OK for: body-parser@1.20.4 want: 2.6.9
+341 silly placeDep ROOT destroy@1.2.0 OK for: body-parser@1.20.4 want: ~1.2.0
+342 silly placeDep ROOT iconv-lite@0.4.24 OK for: body-parser@1.20.4 want: ~0.4.24
+343 silly placeDep ROOT raw-body@2.5.3 OK for: body-parser@1.20.4 want: ~2.5.3
+344 silly placeDep ROOT unpipe@1.0.0 OK for: body-parser@1.20.4 want: ~1.0.0
+345 silly fetch manifest safer-buffer@>= 2.1.2 < 3
+346 silly packumentCache full:https://registry.npmjs.org/safer-buffer cache-miss
+347 http fetch GET 200 https://registry.npmjs.org/safer-buffer 118ms (cache revalidated)
+348 silly packumentCache full:https://registry.npmjs.org/safer-buffer set size:18521 disposed:false
+349 silly placeDep node_modules/finalhandler debug@2.6.9 OK for: finalhandler@1.3.2 want: 2.6.9
+350 silly placeDep ROOT inherits@2.0.4 OK for: http-errors@2.0.1 want: ~2.0.4
+351 silly placeDep ROOT toidentifier@1.0.1 OK for: http-errors@2.0.1 want: ~1.0.1
+352 silly placeDep ROOT safer-buffer@2.1.2 OK for: iconv-lite@0.4.24 want: >= 2.1.2 < 3
+353 silly placeDep ROOT mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+354 silly placeDep ROOT @prisma/config@6.19.2 OK for: prisma@6.19.2 want: 6.19.2
+355 silly placeDep ROOT @prisma/engines@6.19.2 OK for: prisma@6.19.2 want: 6.19.2
+356 silly fetch manifest c12@3.1.0
+357 silly packumentCache full:https://registry.npmjs.org/c12 cache-miss
+358 silly fetch manifest effect@3.18.4
+359 silly packumentCache full:https://registry.npmjs.org/effect cache-miss
+360 silly fetch manifest empathic@2.0.0
+361 silly packumentCache full:https://registry.npmjs.org/empathic cache-miss
+362 silly fetch manifest deepmerge-ts@7.1.5
+363 silly packumentCache full:https://registry.npmjs.org/deepmerge-ts cache-miss
+364 silly fetch manifest @prisma/debug@6.19.2
+365 silly packumentCache full:https://registry.npmjs.org/@prisma%2fdebug cache-miss
+366 silly fetch manifest @prisma/fetch-engine@6.19.2
+367 silly packumentCache full:https://registry.npmjs.org/@prisma%2ffetch-engine cache-miss
+368 silly fetch manifest @prisma/get-platform@6.19.2
+369 silly packumentCache full:https://registry.npmjs.org/@prisma%2fget-platform cache-miss
+370 http fetch GET 200 https://registry.npmjs.org/c12 59ms (cache revalidated)
+371 silly packumentCache full:https://registry.npmjs.org/c12 set size:170641 disposed:false
+372 silly fetch manifest @prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7
+373 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines-version cache-miss
+374 http fetch GET 200 https://registry.npmjs.org/empathic 67ms (cache revalidated)
+375 silly packumentCache full:https://registry.npmjs.org/empathic set size:18290 disposed:false
+376 http fetch GET 200 https://registry.npmjs.org/deepmerge-ts 69ms (cache revalidated)
+377 silly packumentCache full:https://registry.npmjs.org/deepmerge-ts set size:334522 disposed:false
+378 http fetch GET 200 https://registry.npmjs.org/@prisma%2ffetch-engine 103ms (cache revalidated)
+379 silly packumentCache full:https://registry.npmjs.org/@prisma%2ffetch-engine set size:31845763 disposed:false
+380 http fetch GET 200 https://registry.npmjs.org/@prisma%2fdebug 256ms (cache revalidated)
+381 silly packumentCache full:https://registry.npmjs.org/@prisma%2fdebug set size:28328910 disposed:false
+382 http fetch GET 200 https://registry.npmjs.org/effect 360ms (cache revalidated)
+383 silly packumentCache full:https://registry.npmjs.org/effect set size:9476356 disposed:false
+384 http fetch GET 200 https://registry.npmjs.org/@prisma%2fengines-version 350ms (cache revalidated)
+385 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines-version set size:9831416 disposed:false
+386 http fetch GET 200 https://registry.npmjs.org/@prisma%2fget-platform 466ms (cache revalidated)
+387 silly packumentCache full:https://registry.npmjs.org/@prisma%2fget-platform set size:27989238 disposed:false
+388 silly fetch manifest magicast@^0.3.5
+389 silly packumentCache full:https://registry.npmjs.org/magicast cache-miss
+390 http fetch GET 200 https://registry.npmjs.org/magicast 43ms (cache revalidated)
+391 silly packumentCache full:https://registry.npmjs.org/magicast set size:77706 disposed:false
+392 silly placeDep ROOT c12@3.1.0 OK for: @prisma/config@6.19.2 want: 3.1.0
+393 silly placeDep ROOT deepmerge-ts@7.1.5 OK for: @prisma/config@6.19.2 want: 7.1.5
+394 silly placeDep ROOT effect@3.18.4 OK for: @prisma/config@6.19.2 want: 3.18.4
+395 silly placeDep ROOT empathic@2.0.0 OK for: @prisma/config@6.19.2 want: 2.0.0
+396 silly fetch manifest rc9@^2.1.2
+397 silly packumentCache full:https://registry.npmjs.org/rc9 cache-miss
+398 silly fetch manifest defu@^6.1.4
+399 silly packumentCache full:https://registry.npmjs.org/defu cache-miss
+400 silly fetch manifest jiti@^2.4.2
+401 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+402 silly fetch manifest giget@^2.0.0
+403 silly packumentCache full:https://registry.npmjs.org/giget cache-miss
+404 silly fetch manifest ohash@^2.0.11
+405 silly packumentCache full:https://registry.npmjs.org/ohash cache-miss
+406 silly fetch manifest pathe@^2.0.3
+407 silly packumentCache full:https://registry.npmjs.org/pathe cache-miss
+408 silly fetch manifest confbox@^0.2.2
+409 silly packumentCache full:https://registry.npmjs.org/confbox cache-miss
+410 http fetch GET 200 https://registry.npmjs.org/confbox 54ms (cache revalidated)
+411 silly packumentCache full:https://registry.npmjs.org/confbox set size:39784 disposed:false
+412 silly fetch manifest exsolve@^1.0.7
+413 silly packumentCache full:https://registry.npmjs.org/exsolve cache-miss
+414 http fetch GET 200 https://registry.npmjs.org/rc9 59ms (cache revalidated)
+415 silly packumentCache full:https://registry.npmjs.org/rc9 set size:62453 disposed:false
+416 silly fetch manifest chokidar@^4.0.3
+417 silly packumentCache full:https://registry.npmjs.org/chokidar cache-miss
+418 http fetch GET 200 https://registry.npmjs.org/ohash 59ms (cache revalidated)
+419 silly packumentCache full:https://registry.npmjs.org/ohash set size:69122 disposed:false
+420 silly fetch manifest pkg-types@^2.2.0
+421 silly packumentCache full:https://registry.npmjs.org/pkg-types cache-miss
+422 http fetch GET 200 https://registry.npmjs.org/defu 67ms (cache revalidated)
+423 silly packumentCache full:https://registry.npmjs.org/defu set size:85562 disposed:false
+424 silly fetch manifest perfect-debounce@^1.0.0
+425 silly packumentCache full:https://registry.npmjs.org/perfect-debounce cache-miss
+426 http fetch GET 200 https://registry.npmjs.org/pathe 73ms (cache revalidated)
+427 silly packumentCache full:https://registry.npmjs.org/pathe set size:68788 disposed:false
+428 silly fetch manifest fast-check@^3.23.1
+429 silly packumentCache full:https://registry.npmjs.org/fast-check cache-miss
+430 http fetch GET 200 https://registry.npmjs.org/giget 76ms (cache revalidated)
+431 silly packumentCache full:https://registry.npmjs.org/giget set size:91121 disposed:false
+432 silly fetch manifest @standard-schema/spec@^1.0.0
+433 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec cache-miss
+434 http fetch GET 200 https://registry.npmjs.org/jiti 80ms (cache revalidated)
+435 silly packumentCache full:https://registry.npmjs.org/jiti set size:382310 disposed:false
+436 http fetch GET 200 https://registry.npmjs.org/exsolve 59ms (cache revalidated)
+437 silly packumentCache full:https://registry.npmjs.org/exsolve set size:56620 disposed:false
+438 http fetch GET 200 https://registry.npmjs.org/chokidar 59ms (cache revalidated)
+439 silly packumentCache full:https://registry.npmjs.org/chokidar set size:255902 disposed:false
+440 http fetch GET 200 https://registry.npmjs.org/perfect-debounce 56ms (cache revalidated)
+441 silly packumentCache full:https://registry.npmjs.org/perfect-debounce set size:28201 disposed:false
+442 http fetch GET 200 https://registry.npmjs.org/pkg-types 64ms (cache revalidated)
+443 silly packumentCache full:https://registry.npmjs.org/pkg-types set size:85931 disposed:false
+444 http fetch GET 200 https://registry.npmjs.org/fast-check 65ms (cache revalidated)
+445 silly packumentCache full:https://registry.npmjs.org/fast-check set size:928591 disposed:false
+446 http fetch GET 200 https://registry.npmjs.org/@standard-schema%2fspec 122ms (cache revalidated)
+447 silly packumentCache full:https://registry.npmjs.org/@standard-schema%2fspec set size:27284 disposed:false
+448 silly placeDep ROOT @prisma/debug@6.19.2 OK for: @prisma/engines@6.19.2 want: 6.19.2
+449 silly placeDep ROOT @prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7 OK for: @prisma/engines@6.19.2 want: 7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7
+450 silly placeDep ROOT @prisma/fetch-engine@6.19.2 OK for: @prisma/engines@6.19.2 want: 6.19.2
+451 silly placeDep ROOT @prisma/get-platform@6.19.2 OK for: @prisma/engines@6.19.2 want: 6.19.2
+452 silly placeDep node_modules/c12 chokidar@4.0.3 OK for: c12@3.1.0 want: ^4.0.3
+453 silly placeDep ROOT confbox@0.2.2 OK for: c12@3.1.0 want: ^0.2.2
+454 silly placeDep ROOT defu@6.1.4 OK for: c12@3.1.0 want: ^6.1.4
+455 silly placeDep ROOT exsolve@1.0.8 OK for: c12@3.1.0 want: ^1.0.7
+456 silly placeDep ROOT giget@2.0.0 OK for: c12@3.1.0 want: ^2.0.0
+457 silly placeDep ROOT jiti@2.6.1 OK for: c12@3.1.0 want: ^2.4.2
+458 silly placeDep ROOT ohash@2.0.11 OK for: c12@3.1.0 want: ^2.0.11
+459 silly placeDep ROOT pathe@2.0.3 OK for: c12@3.1.0 want: ^2.0.3
+460 silly placeDep ROOT perfect-debounce@1.0.0 OK for: c12@3.1.0 want: ^1.0.0
+461 silly placeDep ROOT pkg-types@2.3.0 OK for: c12@3.1.0 want: ^2.2.0
+462 silly placeDep ROOT rc9@2.1.2 OK for: c12@3.1.0 want: ^2.1.2
+463 silly fetch manifest readdirp@^4.0.1
+464 silly packumentCache full:https://registry.npmjs.org/readdirp cache-miss
+465 silly fetch manifest nypm@^0.6.0
+466 silly packumentCache full:https://registry.npmjs.org/nypm cache-miss
+467 silly fetch manifest citty@^0.1.6
+468 silly packumentCache full:https://registry.npmjs.org/citty cache-miss
+469 silly fetch manifest consola@^3.4.0
+470 silly packumentCache full:https://registry.npmjs.org/consola cache-miss
+471 silly fetch manifest node-fetch-native@^1.6.6
+472 silly packumentCache full:https://registry.npmjs.org/node-fetch-native cache-miss
+473 silly fetch manifest destr@^2.0.3
+474 silly packumentCache full:https://registry.npmjs.org/destr cache-miss
+475 http fetch GET 200 https://registry.npmjs.org/nypm 52ms (cache revalidated)
+476 silly packumentCache full:https://registry.npmjs.org/nypm set size:80295 disposed:false
+477 http fetch GET 200 https://registry.npmjs.org/citty 53ms (cache revalidated)
+478 silly packumentCache full:https://registry.npmjs.org/citty set size:29428 disposed:false
+479 http fetch GET 200 https://registry.npmjs.org/destr 53ms (cache revalidated)
+480 silly packumentCache full:https://registry.npmjs.org/destr set size:65344 disposed:false
+481 http fetch GET 200 https://registry.npmjs.org/consola 56ms (cache revalidated)
+482 silly packumentCache full:https://registry.npmjs.org/consola set size:324648 disposed:false
+483 http fetch GET 200 https://registry.npmjs.org/readdirp 59ms (cache revalidated)
+484 silly packumentCache full:https://registry.npmjs.org/readdirp set size:107589 disposed:false
+485 http fetch GET 200 https://registry.npmjs.org/node-fetch-native 67ms (cache revalidated)
+486 silly packumentCache full:https://registry.npmjs.org/node-fetch-native set size:114626 disposed:false
+487 silly placeDep ROOT @standard-schema/spec@1.1.0 OK for: effect@3.18.4 want: ^1.0.0
+488 silly placeDep ROOT fast-check@3.23.2 OK for: effect@3.18.4 want: ^3.23.1
+489 silly fetch manifest pure-rand@^6.1.0
+490 silly packumentCache full:https://registry.npmjs.org/pure-rand cache-miss
+491 http fetch GET 200 https://registry.npmjs.org/pure-rand 66ms (cache revalidated)
+492 silly packumentCache full:https://registry.npmjs.org/pure-rand set size:165525 disposed:false
+493 silly placeDep ROOT pure-rand@6.1.0 OK for: fast-check@3.23.2 want: ^6.1.0
+494 silly placeDep ROOT citty@0.1.6 OK for: giget@2.0.0 want: ^0.1.6
+495 silly placeDep ROOT consola@3.4.2 OK for: giget@2.0.0 want: ^3.4.0
+496 silly placeDep ROOT node-fetch-native@1.6.7 OK for: giget@2.0.0 want: ^1.6.6
+497 silly placeDep ROOT nypm@0.6.4 OK for: giget@2.0.0 want: ^0.6.0
+498 silly fetch manifest consola@^3.2.3
+499 silly packumentCache full:https://registry.npmjs.org/consola cache-hit
+500 silly fetch manifest citty@^0.2.0
+501 silly packumentCache full:https://registry.npmjs.org/citty cache-hit
+502 silly fetch manifest tinyexec@^1.0.2
+503 silly packumentCache full:https://registry.npmjs.org/tinyexec cache-miss
+504 http fetch GET 200 https://registry.npmjs.org/tinyexec 54ms (cache revalidated)
+505 silly packumentCache full:https://registry.npmjs.org/tinyexec set size:38584 disposed:false
+506 silly placeDep node_modules/nypm citty@0.2.0 OK for: nypm@0.6.4 want: ^0.2.0
+507 silly placeDep ROOT tinyexec@1.0.2 OK for: nypm@0.6.4 want: ^1.0.2
+508 silly placeDep ROOT side-channel@1.1.0 OK for: qs@6.14.1 want: ^1.1.0
+509 silly fetch manifest es-errors@^1.3.0
+510 silly packumentCache full:https://registry.npmjs.org/es-errors cache-miss
+511 silly fetch manifest object-inspect@^1.13.3
+512 silly packumentCache full:https://registry.npmjs.org/object-inspect cache-miss
+513 silly fetch manifest side-channel-list@^1.0.0
+514 silly packumentCache full:https://registry.npmjs.org/side-channel-list cache-miss
+515 silly fetch manifest side-channel-map@^1.0.1
+516 silly packumentCache full:https://registry.npmjs.org/side-channel-map cache-miss
+517 silly fetch manifest side-channel-weakmap@^1.0.2
+518 silly packumentCache full:https://registry.npmjs.org/side-channel-weakmap cache-miss
+519 http fetch GET 200 https://registry.npmjs.org/side-channel-map 50ms (cache revalidated)
+520 silly packumentCache full:https://registry.npmjs.org/side-channel-map set size:9126 disposed:false
+521 http fetch GET 200 https://registry.npmjs.org/es-errors 55ms (cache revalidated)
+522 silly packumentCache full:https://registry.npmjs.org/es-errors set size:16918 disposed:false
+523 http fetch GET 200 https://registry.npmjs.org/side-channel-list 69ms (cache revalidated)
+524 silly packumentCache full:https://registry.npmjs.org/side-channel-list set size:6005 disposed:false
+525 http fetch GET 200 https://registry.npmjs.org/object-inspect 75ms (cache revalidated)
+526 silly packumentCache full:https://registry.npmjs.org/object-inspect set size:101912 disposed:false
+527 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap 76ms (cache revalidated)
+528 silly packumentCache full:https://registry.npmjs.org/side-channel-weakmap set size:12620 disposed:false
+529 silly placeDep ROOT destr@2.0.5 OK for: rc9@2.1.2 want: ^2.0.3
+530 silly placeDep node_modules/send debug@2.6.9 OK for: send@0.19.2 want: 2.6.9
+531 silly placeDep ROOT mime@1.6.0 OK for: send@0.19.2 want: 1.6.0
+532 silly placeDep ROOT es-errors@1.3.0 OK for: side-channel@1.1.0 want: ^1.3.0
+533 silly placeDep ROOT object-inspect@1.13.4 OK for: side-channel@1.1.0 want: ^1.13.3
+534 silly placeDep ROOT side-channel-list@1.0.0 OK for: side-channel@1.1.0 want: ^1.0.0
+535 silly placeDep ROOT side-channel-map@1.0.1 OK for: side-channel@1.1.0 want: ^1.0.1
+536 silly placeDep ROOT side-channel-weakmap@1.0.2 OK for: side-channel@1.1.0 want: ^1.0.2
+537 silly fetch manifest call-bound@^1.0.2
+538 silly packumentCache full:https://registry.npmjs.org/call-bound cache-miss
+539 silly fetch manifest get-intrinsic@^1.2.5
+540 silly packumentCache full:https://registry.npmjs.org/get-intrinsic cache-miss
+541 silly fetch manifest call-bound@^1.0.2
+542 silly packumentCache full:https://registry.npmjs.org/call-bound cache-miss
+543 silly fetch manifest get-intrinsic@^1.2.5
+544 silly packumentCache full:https://registry.npmjs.org/get-intrinsic cache-miss
+545 http fetch GET 200 https://registry.npmjs.org/call-bound 57ms (cache revalidated)
+546 silly packumentCache full:https://registry.npmjs.org/call-bound set size:15317 disposed:false
+547 http fetch GET 200 https://registry.npmjs.org/get-intrinsic 58ms (cache revalidated)
+548 silly packumentCache full:https://registry.npmjs.org/get-intrinsic set size:60985 disposed:false
+549 http fetch GET 200 https://registry.npmjs.org/get-intrinsic 63ms (cache revalidated)
+550 silly packumentCache full:https://registry.npmjs.org/get-intrinsic set size:60985 disposed:false
+551 silly packumentCache full:https://registry.npmjs.org/get-intrinsic dispose
+552 http fetch GET 200 https://registry.npmjs.org/call-bound 79ms (cache revalidated)
+553 silly packumentCache full:https://registry.npmjs.org/call-bound set size:15317 disposed:false
+554 silly packumentCache full:https://registry.npmjs.org/call-bound dispose
+555 silly placeDep ROOT call-bound@1.0.4 OK for: side-channel-map@1.0.1 want: ^1.0.2
+556 silly placeDep ROOT get-intrinsic@1.3.0 OK for: side-channel-map@1.0.1 want: ^1.2.5
+557 silly fetch manifest call-bind-apply-helpers@^1.0.2
+558 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers cache-miss
+559 silly fetch manifest get-intrinsic@^1.3.0
+560 silly packumentCache full:https://registry.npmjs.org/get-intrinsic cache-hit
+561 silly fetch manifest gopd@^1.2.0
+562 silly packumentCache full:https://registry.npmjs.org/gopd cache-miss
+563 silly fetch manifest hasown@^2.0.2
+564 silly packumentCache full:https://registry.npmjs.org/hasown cache-miss
+565 silly fetch manifest get-proto@^1.0.1
+566 silly packumentCache full:https://registry.npmjs.org/get-proto cache-miss
+567 silly fetch manifest has-symbols@^1.1.0
+568 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-miss
+569 silly fetch manifest function-bind@^1.1.2
+570 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+571 silly fetch manifest es-object-atoms@^1.1.1
+572 silly packumentCache full:https://registry.npmjs.org/es-object-atoms cache-miss
+573 http fetch GET 200 https://registry.npmjs.org/get-proto 47ms (cache revalidated)
+574 silly packumentCache full:https://registry.npmjs.org/get-proto set size:8300 disposed:false
+575 silly fetch manifest math-intrinsics@^1.1.0
+576 silly packumentCache full:https://registry.npmjs.org/math-intrinsics cache-miss
+577 http fetch GET 200 https://registry.npmjs.org/has-symbols 55ms (cache revalidated)
+578 silly packumentCache full:https://registry.npmjs.org/has-symbols set size:21550 disposed:false
+579 silly fetch manifest es-define-property@^1.0.1
+580 silly packumentCache full:https://registry.npmjs.org/es-define-property cache-miss
+581 http fetch GET 200 https://registry.npmjs.org/hasown 56ms (cache revalidated)
+582 silly packumentCache full:https://registry.npmjs.org/hasown set size:12476 disposed:false
+583 silly fetch manifest call-bind-apply-helpers@^1.0.2
+584 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers cache-miss
+585 http fetch GET 200 https://registry.npmjs.org/gopd 60ms (cache revalidated)
+586 silly packumentCache full:https://registry.npmjs.org/gopd set size:11458 disposed:false
+587 http fetch GET 200 https://registry.npmjs.org/es-object-atoms 67ms (cache revalidated)
+588 silly packumentCache full:https://registry.npmjs.org/es-object-atoms set size:15304 disposed:false
+589 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers 69ms (cache revalidated)
+590 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers set size:12744 disposed:false
+591 http fetch GET 200 https://registry.npmjs.org/function-bind 77ms (cache revalidated)
+592 silly packumentCache full:https://registry.npmjs.org/function-bind set size:15733 disposed:false
+593 http fetch GET 200 https://registry.npmjs.org/math-intrinsics 40ms (cache revalidated)
+594 silly packumentCache full:https://registry.npmjs.org/math-intrinsics set size:9265 disposed:false
+595 http fetch GET 200 https://registry.npmjs.org/es-define-property 45ms (cache revalidated)
+596 silly packumentCache full:https://registry.npmjs.org/es-define-property set size:8542 disposed:false
+597 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers 50ms (cache revalidated)
+598 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers set size:12744 disposed:false
+599 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers dispose
+600 silly placeDep ROOT call-bind-apply-helpers@1.0.2 OK for: call-bound@1.0.4 want: ^1.0.2
+601 silly placeDep ROOT function-bind@1.1.2 OK for: call-bind-apply-helpers@1.0.2 want: ^1.1.2
+602 silly placeDep ROOT es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+603 silly placeDep ROOT es-object-atoms@1.1.1 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+604 silly placeDep ROOT get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+605 silly placeDep ROOT gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+606 silly placeDep ROOT has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+607 silly placeDep ROOT hasown@2.0.2 OK for: get-intrinsic@1.3.0 want: ^2.0.2
+608 silly placeDep ROOT math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+609 silly fetch manifest dunder-proto@^1.0.1
+610 silly packumentCache full:https://registry.npmjs.org/dunder-proto cache-miss
+611 http fetch GET 200 https://registry.npmjs.org/dunder-proto 44ms (cache revalidated)
+612 silly packumentCache full:https://registry.npmjs.org/dunder-proto set size:8256 disposed:false
+613 silly placeDep ROOT dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+614 silly placeDep ROOT media-typer@0.3.0 OK for: type-is@1.6.18 want: 0.3.0
+615 silly placeDep ROOT @types/mime@1.3.5 OK for: @types/send@0.17.6 want: ^1
+616 silly placeDep node_modules/body-parser ms@2.0.0 OK for: debug@2.6.9 want: 2.0.0
+617 silly placeDep node_modules/c12 readdirp@4.1.2 OK for: chokidar@4.0.3 want: ^4.0.1
+618 silly placeDep node_modules/express ms@2.0.0 OK for: debug@2.6.9 want: 2.0.0
+619 silly placeDep node_modules/finalhandler ms@2.0.0 OK for: debug@2.6.9 want: 2.0.0
+620 silly placeDep node_modules/send/node_modules/debug ms@2.0.0 OK for: debug@2.6.9 want: 2.0.0
+621 silly reify mark retired [
+621 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/accepts'
+621 silly reify ]
+622 silly reify mark retired [
+622 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/aws-ssl-profiles'
+622 silly reify ]
+623 silly reify mark retired [
+623 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/body-parser'
+623 silly reify ]
+624 silly reify mark retired [
+624 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/bcryptjs',
+624 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/bcrypt'
+624 silly reify ]
+625 silly reify mark retired [
+625 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/c12/node_modules/dotenv'
+625 silly reify ]
+626 silly reify mark retired [
+626 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/content-disposition'
+626 silly reify ]
+627 silly reify mark retired [
+627 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/chevrotain'
+627 silly reify ]
+628 silly reify mark retired [
+628 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/csstype'
+628 silly reify ]
+629 silly reify mark retired [
+629 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/cross-spawn'
+629 silly reify ]
+630 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/dotenv' ]
+631 silly reify mark retired [
+631 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/cookie-signature'
+631 silly reify ]
+632 silly reify mark retired [
+632 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/express'
+632 silly reify ]
+633 silly reify mark retired [
+633 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/finalhandler'
+633 silly reify ]
+634 silly reify mark retired [
+634 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/foreground-child'
+634 silly reify ]
+635 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/fresh' ]
+636 silly reify mark retired [
+636 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/generate-function'
+636 silly reify ]
+637 silly reify mark retired [
+637 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/graceful-fs'
+637 silly reify ]
+638 silly reify mark retired [
+638 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/get-port-please'
+638 silly reify ]
+639 silly reify mark retired [
+639 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/graphmatch'
+639 silly reify ]
+640 silly reify mark retired [
+640 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/http-status-codes'
+640 silly reify ]
+641 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/helmet' ]
+642 silly reify mark retired [
+642 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/iconv-lite'
+642 silly reify ]
+643 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/hono' ]
+644 silly reify mark retired [
+644 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/grammex'
+644 silly reify ]
+645 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/isexe' ]
+646 silly reify mark retired [
+646 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/is-promise'
+646 silly reify ]
+647 silly reify mark retired [
+647 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/lilconfig'
+647 silly reify ]
+648 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/lodash' ]
+649 silly reify mark retired [
+649 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/is-property'
+649 silly reify ]
+650 silly reify mark retired [
+650 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/mime-db'
+650 silly reify ]
+651 silly reify mark retired [
+651 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/merge-descriptors'
+651 silly reify ]
+652 silly reify mark retired [
+652 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/mime-types'
+652 silly reify ]
+653 silly reify mark retired [
+653 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/lru.min'
+653 silly reify ]
+654 silly reify mark retired [
+654 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/media-typer'
+654 silly reify ]
+655 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/long' ]
+656 silly reify mark retired [
+656 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/negotiator'
+656 silly reify ]
+657 silly reify mark retired [
+657 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/named-placeholders'
+657 silly reify ]
+658 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/mysql2' ]
+659 silly reify mark retired [
+659 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/path-to-regexp'
+659 silly reify ]
+660 silly reify mark retired [
+660 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/path-key'
+660 silly reify ]
+661 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/once' ]
+662 silly reify mark retired [
+662 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/prisma',
+662 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/prisma'
+662 silly reify ]
+663 silly reify mark retired [
+663 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/postgres'
+663 silly reify ]
+664 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/react' ]
+665 silly reify mark retired [
+665 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/react-dom'
+665 silly reify ]
+666 silly reify mark retired [
+666 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/proper-lockfile'
+666 silly reify ]
+667 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/remeda' ]
+668 silly reify mark retired [
+668 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/regexp-to-ast'
+668 silly reify ]
+669 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/retry' ]
+670 silly reify mark retired [
+670 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/scheduler'
+670 silly reify ]
+671 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/send' ]
+672 silly reify mark retired [
+672 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/seq-queue'
+672 silly reify ]
+673 silly reify mark retired [
+673 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/serve-static'
+673 silly reify ]
+674 silly reify mark retired [
+674 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/shebang-command'
+674 silly reify ]
+675 silly reify mark retired [
+675 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/raw-body'
+675 silly reify ]
+676 silly reify mark retired [
+676 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/shebang-regex'
+676 silly reify ]
+677 silly reify mark retired [
+677 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/signal-exit'
+677 silly reify ]
+678 silly reify mark retired [
+678 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/sqlstring'
+678 silly reify ]
+679 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/router' ]
+680 silly reify mark retired [
+680 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/std-env'
+680 silly reify ]
+681 silly reify mark retired [
+681 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/type-is'
+681 silly reify ]
+682 silly reify mark retired [
+682 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/undici-types'
+682 silly reify ]
+683 silly reify mark retired [
+683 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/valibot'
+683 silly reify ]
+684 silly reify mark retired [
+684 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/uuid',
+684 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/uuid'
+684 silly reify ]
+685 silly reify mark retired [
+685 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/which',
+685 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/node-which'
+685 silly reify ]
+686 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/wrappy' ]
+687 silly reify mark retired [
+687 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/types'
+687 silly reify ]
+688 silly reify mark retired [
+688 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/cst-dts-gen'
+688 silly reify ]
+689 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/zod' ]
+690 silly reify mark retired [
+690 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/gast'
+690 silly reify ]
+691 silly reify mark retired [
+691 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/zeptomatch'
+691 silly reify ]
+692 silly reify mark retired [
+692 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/utils'
+692 silly reify ]
+693 silly reify mark retired [
+693 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/pglite-tools'
+693 silly reify ]
+694 silly reify mark retired [
+694 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/pglite'
+694 silly reify ]
+695 silly reify mark retired [
+695 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/pglite-socket',
+695 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/pglite-server'
+695 silly reify ]
+696 silly reify mark retired [
+696 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@hono/node-server'
+696 silly reify ]
+697 silly reify mark retired [
+697 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@mrleebo/prisma-ast'
+697 silly reify ]
+698 silly reify mark retired [
+698 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/debug'
+698 silly reify ]
+699 silly reify mark retired [
+699 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/dev'
+699 silly reify ]
+700 silly reify mark retired [
+700 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/fetch-engine'
+700 silly reify ]
+701 silly reify mark retired [
+701 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines-version'
+701 silly reify ]
+702 silly reify mark retired [
+702 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/query-plan-executor'
+702 silly reify ]
+703 silly reify mark retired [
+703 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/get-platform'
+703 silly reify ]
+704 silly reify mark retired [
+704 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/config'
+704 silly reify ]
+705 silly reify mark retired [
+705 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/studio-core'
+705 silly reify ]
+706 silly reify mark retired [
+706 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines'
+706 silly reify ]
+707 silly reify mark retired [
+707 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/express'
+707 silly reify ]
+708 silly reify mark retired [
+708 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/node'
+708 silly reify ]
+709 silly reify mark retired [
+709 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/react'
+709 silly reify ]
+710 silly reify mark retired [
+710 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/express-serve-static-core'
+710 silly reify ]
+711 silly reify mark retired [
+711 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/serve-static'
+711 silly reify ]
+712 silly reify mark retired [
+712 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/uuid'
+712 silly reify ]
+713 silly reify moves {
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/accepts': '/Applications/Shadow Operator/prospecting-api/node_modules/.accepts-WkjtUGuq',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/aws-ssl-profiles': '/Applications/Shadow Operator/prospecting-api/node_modules/.aws-ssl-profiles-NMjTfiJb',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/body-parser': '/Applications/Shadow Operator/prospecting-api/node_modules/.body-parser-m33MkqHT',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/bcryptjs': '/Applications/Shadow Operator/prospecting-api/node_modules/.bcryptjs-goFDsHUY',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/bcrypt': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.bcrypt-gJzxkeCW',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/c12/node_modules/dotenv': '/Applications/Shadow Operator/prospecting-api/node_modules/c12/node_modules/.dotenv-cjoPGFsv',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/content-disposition': '/Applications/Shadow Operator/prospecting-api/node_modules/.content-disposition-DI7djTm4',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/chevrotain': '/Applications/Shadow Operator/prospecting-api/node_modules/.chevrotain-7TTuQ2Dd',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/csstype': '/Applications/Shadow Operator/prospecting-api/node_modules/.csstype-dttlBqUf',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/cross-spawn': '/Applications/Shadow Operator/prospecting-api/node_modules/.cross-spawn-9PEnaji6',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/dotenv': '/Applications/Shadow Operator/prospecting-api/node_modules/.dotenv-1yCLUR44',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/cookie-signature': '/Applications/Shadow Operator/prospecting-api/node_modules/.cookie-signature-ayHxe4wA',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/express': '/Applications/Shadow Operator/prospecting-api/node_modules/.express-oB85TJBS',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/finalhandler': '/Applications/Shadow Operator/prospecting-api/node_modules/.finalhandler-xgrOKdpl',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/foreground-child': '/Applications/Shadow Operator/prospecting-api/node_modules/.foreground-child-FIs3s0pc',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/fresh': '/Applications/Shadow Operator/prospecting-api/node_modules/.fresh-G6ZnCLqL',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/generate-function': '/Applications/Shadow Operator/prospecting-api/node_modules/.generate-function-R1UzjI16',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/graceful-fs': '/Applications/Shadow Operator/prospecting-api/node_modules/.graceful-fs-Po0Hlo8c',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/get-port-please': '/Applications/Shadow Operator/prospecting-api/node_modules/.get-port-please-bYawuP2F',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/graphmatch': '/Applications/Shadow Operator/prospecting-api/node_modules/.graphmatch-E2oedhch',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/http-status-codes': '/Applications/Shadow Operator/prospecting-api/node_modules/.http-status-codes-mHu4yxsH',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/helmet': '/Applications/Shadow Operator/prospecting-api/node_modules/.helmet-NhulhQ6A',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/iconv-lite': '/Applications/Shadow Operator/prospecting-api/node_modules/.iconv-lite-bwXJriCf',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/hono': '/Applications/Shadow Operator/prospecting-api/node_modules/.hono-U2m34cSS',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/grammex': '/Applications/Shadow Operator/prospecting-api/node_modules/.grammex-x4FlZAkn',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/isexe': '/Applications/Shadow Operator/prospecting-api/node_modules/.isexe-J6gp46qa',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/is-promise': '/Applications/Shadow Operator/prospecting-api/node_modules/.is-promise-jo2eaFB5',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/lilconfig': '/Applications/Shadow Operator/prospecting-api/node_modules/.lilconfig-rwYOZHuk',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/lodash': '/Applications/Shadow Operator/prospecting-api/node_modules/.lodash-G7z7leRo',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/is-property': '/Applications/Shadow Operator/prospecting-api/node_modules/.is-property-jeAi5xBT',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/mime-db': '/Applications/Shadow Operator/prospecting-api/node_modules/.mime-db-ykvm3yI4',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/merge-descriptors': '/Applications/Shadow Operator/prospecting-api/node_modules/.merge-descriptors-24TbxF3k',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/mime-types': '/Applications/Shadow Operator/prospecting-api/node_modules/.mime-types-nm6gy0Ic',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/lru.min': '/Applications/Shadow Operator/prospecting-api/node_modules/.lru.min-oGvBsS2B',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/media-typer': '/Applications/Shadow Operator/prospecting-api/node_modules/.media-typer-21EsjKef',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/long': '/Applications/Shadow Operator/prospecting-api/node_modules/.long-NJfOs1rx',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/negotiator': '/Applications/Shadow Operator/prospecting-api/node_modules/.negotiator-UIs85QhU',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/named-placeholders': '/Applications/Shadow Operator/prospecting-api/node_modules/.named-placeholders-pRvgjpVs',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/mysql2': '/Applications/Shadow Operator/prospecting-api/node_modules/.mysql2-150byB83',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/path-to-regexp': '/Applications/Shadow Operator/prospecting-api/node_modules/.path-to-regexp-jOoikPk7',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/path-key': '/Applications/Shadow Operator/prospecting-api/node_modules/.path-key-zLK0nIEK',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/once': '/Applications/Shadow Operator/prospecting-api/node_modules/.once-6IBLEXh4',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/prisma': '/Applications/Shadow Operator/prospecting-api/node_modules/.prisma-fMdGFsLJ',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/prisma': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.prisma-8RG7wiEk',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/postgres': '/Applications/Shadow Operator/prospecting-api/node_modules/.postgres-cPVWPUtg',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/react': '/Applications/Shadow Operator/prospecting-api/node_modules/.react-4gDEFYv4',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/react-dom': '/Applications/Shadow Operator/prospecting-api/node_modules/.react-dom-FntBz1lA',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/proper-lockfile': '/Applications/Shadow Operator/prospecting-api/node_modules/.proper-lockfile-2D0YCWag',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/remeda': '/Applications/Shadow Operator/prospecting-api/node_modules/.remeda-9HdaOw4b',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/regexp-to-ast': '/Applications/Shadow Operator/prospecting-api/node_modules/.regexp-to-ast-s3tKsZho',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/retry': '/Applications/Shadow Operator/prospecting-api/node_modules/.retry-8EhWDwFi',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/scheduler': '/Applications/Shadow Operator/prospecting-api/node_modules/.scheduler-sOfrgR1s',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/send': '/Applications/Shadow Operator/prospecting-api/node_modules/.send-sKTmGtQB',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/seq-queue': '/Applications/Shadow Operator/prospecting-api/node_modules/.seq-queue-7w2djaOt',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/serve-static': '/Applications/Shadow Operator/prospecting-api/node_modules/.serve-static-PT8IA7Nv',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/shebang-command': '/Applications/Shadow Operator/prospecting-api/node_modules/.shebang-command-hxKCNDzb',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/raw-body': '/Applications/Shadow Operator/prospecting-api/node_modules/.raw-body-TgCWbtEe',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/shebang-regex': '/Applications/Shadow Operator/prospecting-api/node_modules/.shebang-regex-W9mSh9BU',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/signal-exit': '/Applications/Shadow Operator/prospecting-api/node_modules/.signal-exit-100WFZt1',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/sqlstring': '/Applications/Shadow Operator/prospecting-api/node_modules/.sqlstring-0EE7l0yS',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/router': '/Applications/Shadow Operator/prospecting-api/node_modules/.router-5pwukpPu',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/std-env': '/Applications/Shadow Operator/prospecting-api/node_modules/.std-env-r2ijgvQq',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/type-is': '/Applications/Shadow Operator/prospecting-api/node_modules/.type-is-QraHnq4j',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/undici-types': '/Applications/Shadow Operator/prospecting-api/node_modules/.undici-types-zXWnldxH',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/valibot': '/Applications/Shadow Operator/prospecting-api/node_modules/.valibot-uNbSI3i9',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/uuid': '/Applications/Shadow Operator/prospecting-api/node_modules/.uuid-R8P9e5Ni',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/uuid': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.uuid-aymAEBZd',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/which': '/Applications/Shadow Operator/prospecting-api/node_modules/.which-g6G6860Y',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/node-which': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.node-which-K5d8pr4e',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/wrappy': '/Applications/Shadow Operator/prospecting-api/node_modules/.wrappy-6S4KLFTv',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/types': '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/.types-7Y0bJUU8',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/cst-dts-gen': '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/.cst-dts-gen-aAVFSuNA',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/zod': '/Applications/Shadow Operator/prospecting-api/node_modules/.zod-FbN52lJc',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/gast': '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/.gast-GFBfSTFx',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/zeptomatch': '/Applications/Shadow Operator/prospecting-api/node_modules/.zeptomatch-x3FLE2ER',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/utils': '/Applications/Shadow Operator/prospecting-api/node_modules/@chevrotain/.utils-2hOFYETn',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/pglite-tools': '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/.pglite-tools-OinO3bvT',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/pglite': '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/.pglite-B7DjA4IO',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/pglite-socket': '/Applications/Shadow Operator/prospecting-api/node_modules/@electric-sql/.pglite-socket-wGx4BFE2',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/pglite-server': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.pglite-server-xAp1q4nd',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@hono/node-server': '/Applications/Shadow Operator/prospecting-api/node_modules/@hono/.node-server-xnakGXth',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@mrleebo/prisma-ast': '/Applications/Shadow Operator/prospecting-api/node_modules/@mrleebo/.prisma-ast-Eh4sHX97',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/debug': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.debug-BGkaW9hV',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/dev': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.dev-ByLkQPSW',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/fetch-engine': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.fetch-engine-V7ARf5YP',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines-version': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.engines-version-LIFe5Z9j',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/query-plan-executor': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.query-plan-executor-RonAslLD',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/get-platform': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.get-platform-ia1i6Vsl',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/config': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.config-90RBEeTM',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/studio-core': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.studio-core-Ut4sEtxT',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.engines-4jX7oLnK',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/express': '/Applications/Shadow Operator/prospecting-api/node_modules/@types/.express-cxEZLbRG',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/node': '/Applications/Shadow Operator/prospecting-api/node_modules/@types/.node-l1QkqGpr',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/react': '/Applications/Shadow Operator/prospecting-api/node_modules/@types/.react-StLnh34s',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/express-serve-static-core': '/Applications/Shadow Operator/prospecting-api/node_modules/@types/.express-serve-static-core-OcBaHHn5',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/serve-static': '/Applications/Shadow Operator/prospecting-api/node_modules/@types/.serve-static-cLszCMFS',
+713 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@types/uuid': '/Applications/Shadow Operator/prospecting-api/node_modules/@types/.uuid-P8toPtVd'
+713 silly reify }
+714 silly audit bulk request {
+714 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+714 silly audit   '@ioredis/commands': [ '1.5.0' ],
+714 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+714 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+714 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+714 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-arm64': [ '3.0.3' ],
+714 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-x64': [ '3.0.3' ],
+714 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm': [ '3.0.3' ],
+714 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm64': [ '3.0.3' ],
+714 silly audit   '@msgpackr-extract/msgpackr-extract-linux-x64': [ '3.0.3' ],
+714 silly audit   '@msgpackr-extract/msgpackr-extract-win32-x64': [ '3.0.3' ],
+714 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+714 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+714 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+714 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+714 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+714 silly audit   '@types/body-parser': [ '1.19.6' ],
+714 silly audit   '@types/connect': [ '3.4.38' ],
+714 silly audit   '@types/cors': [ '2.8.19' ],
+714 silly audit   '@types/jsonwebtoken': [ '9.0.10' ],
+714 silly audit   '@types/ms': [ '2.1.0' ],
+714 silly audit   acorn: [ '8.15.0' ],
+714 silly audit   'acorn-walk': [ '8.3.4' ],
+714 silly audit   anymatch: [ '3.1.3' ],
+714 silly audit   arg: [ '4.1.3' ],
+714 silly audit   'balanced-match': [ '1.0.2' ],
+714 silly audit   'basic-auth': [ '2.0.1' ],
+714 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+714 silly audit   'binary-extensions': [ '2.3.0' ],
+714 silly audit   'brace-expansion': [ '1.1.12' ],
+714 silly audit   braces: [ '3.0.3' ],
+714 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+714 silly audit   bullmq: [ '5.67.2' ],
+714 silly audit   uuid: [ '11.1.0', '9.0.1' ],
+714 silly audit   chokidar: [ '3.6.0', '4.0.3' ],
+714 silly audit   dotenv: [ '16.6.1' ],
+714 silly audit   readdirp: [ '3.6.0', '4.1.2' ],
+714 silly audit   'cluster-key-slot': [ '1.1.2' ],
+714 silly audit   'concat-map': [ '0.0.1' ],
+714 silly audit   cookie: [ '0.7.2' ],
+714 silly audit   cors: [ '2.8.6' ],
+714 silly audit   'create-require': [ '1.1.1' ],
+714 silly audit   'cron-parser': [ '4.9.0' ],
+714 silly audit   debug: [ '4.4.3', '2.6.9' ],
+714 silly audit   denque: [ '2.1.0' ],
+714 silly audit   depd: [ '2.0.0' ],
+714 silly audit   'detect-libc': [ '2.1.2' ],
+714 silly audit   diff: [ '4.0.4' ],
+714 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+714 silly audit   'ee-first': [ '1.1.1' ],
+714 silly audit   'fill-range': [ '7.1.1' ],
+714 silly audit   forwarded: [ '0.2.0' ],
+714 silly audit   fsevents: [ '2.3.3' ],
+714 silly audit   'glob-parent': [ '5.1.2' ],
+714 silly audit   'has-flag': [ '3.0.0' ],
+714 silly audit   'ignore-by-default': [ '1.0.1' ],
+714 silly audit   ioredis: [ '5.9.2' ],
+714 silly audit   'ipaddr.js': [ '1.9.1' ],
+714 silly audit   'is-binary-path': [ '2.1.0' ],
+714 silly audit   'is-extglob': [ '2.1.1' ],
+714 silly audit   'is-glob': [ '4.0.3' ],
+714 silly audit   'is-number': [ '7.0.0' ],
+714 silly audit   jsonwebtoken: [ '9.0.3' ],
+714 silly audit   jwa: [ '2.0.1' ],
+714 silly audit   jws: [ '4.0.1' ],
+714 silly audit   'lodash.defaults': [ '4.2.0' ],
+714 silly audit   'lodash.includes': [ '4.3.0' ],
+714 silly audit   'lodash.isarguments': [ '3.1.0' ],
+714 silly audit   'lodash.isboolean': [ '3.0.3' ],
+714 silly audit   'lodash.isinteger': [ '4.0.4' ],
+714 silly audit   'lodash.isnumber': [ '3.0.3' ],
+714 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+714 silly audit   'lodash.isstring': [ '4.0.1' ],
+714 silly audit   'lodash.once': [ '4.1.1' ],
+714 silly audit   luxon: [ '3.7.2' ],
+714 silly audit   'make-error': [ '1.3.6' ],
+714 silly audit   minimatch: [ '3.1.2' ],
+714 silly audit   morgan: [ '1.10.1' ],
+714 silly audit   ms: [ '2.0.0', '2.1.3' ],
+714 silly audit   'on-finished': [ '2.3.0', '2.4.1' ],
+714 silly audit   msgpackr: [ '1.11.5' ],
+714 silly audit   'msgpackr-extract': [ '3.0.3' ],
+714 silly audit   'node-abort-controller': [ '3.1.1' ],
+714 silly audit   'node-gyp-build-optional-packages': [ '5.2.2' ],
+714 silly audit   nodemon: [ '3.1.11' ],
+714 silly audit   'normalize-path': [ '3.0.0' ],
+714 silly audit   'object-assign': [ '4.1.1' ],
+714 silly audit   'on-headers': [ '1.1.0' ],
+714 silly audit   picomatch: [ '2.3.1' ],
+714 silly audit   'proxy-addr': [ '2.0.7' ],
+714 silly audit   'pstree.remy': [ '1.1.8' ],
+714 silly audit   'redis-errors': [ '1.2.0' ],
+714 silly audit   'redis-parser': [ '3.0.0' ],
+714 silly audit   semver: [ '7.7.3' ],
+714 silly audit   'simple-update-notifier': [ '2.0.0' ],
+714 silly audit   'standard-as-callback': [ '2.1.0' ],
+714 silly audit   'supports-color': [ '5.5.0' ],
+714 silly audit   'to-regex-range': [ '5.0.1' ],
+714 silly audit   touch: [ '3.1.1' ],
+714 silly audit   'ts-node': [ '10.9.2' ],
+714 silly audit   tslib: [ '2.8.1' ],
+714 silly audit   typescript: [ '5.9.3' ],
+714 silly audit   undefsafe: [ '2.0.5' ],
+714 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+714 silly audit   vary: [ '1.1.2' ],
+714 silly audit   yn: [ '3.1.1' ],
+714 silly audit   '@prisma/client': [ '7.3.0' ],
+714 silly audit   '@types/express': [ '4.17.25' ],
+714 silly audit   '@types/node': [ '20.19.31' ],
+714 silly audit   '@types/uuid': [ '9.0.8' ],
+714 silly audit   bcryptjs: [ '2.4.3' ],
+714 silly audit   express: [ '4.22.1' ],
+714 silly audit   helmet: [ '7.2.0' ],
+714 silly audit   prisma: [ '6.19.2' ],
+714 silly audit   zod: [ '3.25.76' ],
+714 silly audit   '@prisma/client-runtime-utils': [ '7.3.0' ],
+714 silly audit   '@types/express-serve-static-core': [ '4.19.8' ],
+714 silly audit   '@types/qs': [ '6.14.0' ],
+714 silly audit   '@types/serve-static': [ '1.15.10' ],
+714 silly audit   '@types/range-parser': [ '1.2.7' ],
+714 silly audit   '@types/send': [ '1.2.1', '0.17.6' ],
+714 silly audit   'undici-types': [ '6.21.0' ],
+714 silly audit   '@types/http-errors': [ '2.0.5' ],
+714 silly audit   accepts: [ '1.3.8' ],
+714 silly audit   'array-flatten': [ '1.1.1' ],
+714 silly audit   'body-parser': [ '1.20.4' ],
+714 silly audit   'content-disposition': [ '0.5.4' ],
+714 silly audit   'content-type': [ '1.0.5' ],
+714 silly audit   'cookie-signature': [ '1.0.7' ],
+714 silly audit   encodeurl: [ '2.0.0' ],
+714 silly audit   'escape-html': [ '1.0.3' ],
+714 silly audit   etag: [ '1.8.1' ],
+714 silly audit   finalhandler: [ '1.3.2' ],
+714 silly audit   fresh: [ '0.5.2' ],
+714 silly audit   'http-errors': [ '2.0.1' ],
+714 silly audit   'merge-descriptors': [ '1.0.3' ],
+714 silly audit   methods: [ '1.1.2' ],
+714 silly audit   parseurl: [ '1.3.3' ],
+714 silly audit   'path-to-regexp': [ '0.1.12' ],
+714 silly audit   qs: [ '6.14.1' ],
+714 silly audit   'range-parser': [ '1.2.1' ],
+714 silly audit   send: [ '0.19.2' ],
+714 silly audit   'serve-static': [ '1.16.3' ],
+714 silly audit   setprototypeof: [ '1.2.0' ],
+714 silly audit   statuses: [ '2.0.2' ],
+714 silly audit   'type-is': [ '1.6.18' ],
+714 silly audit   'utils-merge': [ '1.0.1' ],
+714 silly audit   'mime-types': [ '2.1.35' ],
+714 silly audit   negotiator: [ '0.6.3' ],
+714 silly audit   bytes: [ '3.1.2' ],
+714 silly audit   destroy: [ '1.2.0' ],
+714 silly audit   'iconv-lite': [ '0.4.24' ],
+714 silly audit   'raw-body': [ '2.5.3' ],
+714 silly audit   unpipe: [ '1.0.0' ],
+714 silly audit   inherits: [ '2.0.4' ],
+714 silly audit   toidentifier: [ '1.0.1' ],
+714 silly audit   'safer-buffer': [ '2.1.2' ],
+714 silly audit   'mime-db': [ '1.52.0' ],
+714 silly audit   '@prisma/config': [ '6.19.2' ],
+714 silly audit   '@prisma/engines': [ '6.19.2' ],
+714 silly audit   c12: [ '3.1.0' ],
+714 silly audit   'deepmerge-ts': [ '7.1.5' ],
+714 silly audit   effect: [ '3.18.4' ],
+714 silly audit   empathic: [ '2.0.0' ],
+714 silly audit   '@prisma/debug': [ '6.19.2' ],
+714 silly audit   '@prisma/engines-version': [ '7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7' ],
+714 silly audit   '@prisma/fetch-engine': [ '6.19.2' ],
+714 silly audit   '@prisma/get-platform': [ '6.19.2' ],
+714 silly audit   confbox: [ '0.2.2' ],
+714 silly audit   defu: [ '6.1.4' ],
+714 silly audit   exsolve: [ '1.0.8' ],
+714 silly audit   giget: [ '2.0.0' ],
+714 silly audit   jiti: [ '2.6.1' ],
+714 silly audit   ohash: [ '2.0.11' ],
+714 silly audit   pathe: [ '2.0.3' ],
+714 silly audit   'perfect-debounce': [ '1.0.0' ],
+714 silly audit   'pkg-types': [ '2.3.0' ],
+714 silly audit   rc9: [ '2.1.2' ],
+714 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+714 silly audit   'fast-check': [ '3.23.2' ],
+714 silly audit   'pure-rand': [ '6.1.0' ],
+714 silly audit   citty: [ '0.1.6', '0.2.0' ],
+714 silly audit   consola: [ '3.4.2' ],
+714 silly audit   'node-fetch-native': [ '1.6.7' ],
+714 silly audit   nypm: [ '0.6.4' ],
+714 silly audit   tinyexec: [ '1.0.2' ],
+714 silly audit   'side-channel': [ '1.1.0' ],
+714 silly audit   destr: [ '2.0.5' ],
+714 silly audit   mime: [ '1.6.0' ],
+714 silly audit   'es-errors': [ '1.3.0' ],
+714 silly audit   'object-inspect': [ '1.13.4' ],
+714 silly audit   'side-channel-list': [ '1.0.0' ],
+714 silly audit   'side-channel-map': [ '1.0.1' ],
+714 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+714 silly audit   'call-bound': [ '1.0.4' ],
+714 silly audit   'get-intrinsic': [ '1.3.0' ],
+714 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+714 silly audit   'function-bind': [ '1.1.2' ],
+714 silly audit   'es-define-property': [ '1.0.1' ],
+714 silly audit   'es-object-atoms': [ '1.1.1' ],
+714 silly audit   'get-proto': [ '1.0.1' ],
+714 silly audit   gopd: [ '1.2.0' ],
+714 silly audit   'has-symbols': [ '1.1.0' ],
+714 silly audit   hasown: [ '2.0.2' ],
+714 silly audit   'math-intrinsics': [ '1.1.0' ],
+714 silly audit   'dunder-proto': [ '1.0.1' ],
+714 silly audit   'media-typer': [ '0.3.0' ],
+714 silly audit   '@types/mime': [ '1.3.5' ]
+714 silly audit }
+715 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64
+716 silly reify mark deleted [
+716 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64'
+716 silly reify ]
+717 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64
+718 silly reify mark deleted [
+718 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64'
+718 silly reify ]
+719 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64
+720 silly reify mark deleted [
+720 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64'
+720 silly reify ]
+721 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm
+722 silly reify mark deleted [
+722 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm'
+722 silly reify ]
+723 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-darwin-x64
+724 silly reify mark deleted [
+724 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-darwin-x64'
+724 silly reify ]
+725 http cache @prisma/engines@https://registry.npmjs.org/@prisma/engines/-/engines-6.19.2.tgz 0ms (cache hit)
+726 http cache @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-6.19.2.tgz 0ms (cache hit)
+727 http cache @prisma/fetch-engine@https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-6.19.2.tgz 0ms (cache hit)
+728 http cache @types/mime@https://registry.npmjs.org/@types/mime/-/mime-1.3.5.tgz 0ms (cache hit)
+729 http cache mime@https://registry.npmjs.org/mime/-/mime-1.6.0.tgz 0ms (cache hit)
+730 http cache destroy@https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz 0ms (cache hit)
+731 http cache utils-merge@https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz 0ms (cache hit)
+732 http cache array-flatten@https://registry.npmjs.org/array-flatten/-/array-flatten-1.1.1.tgz 0ms (cache hit)
+733 http cache methods@https://registry.npmjs.org/methods/-/methods-1.1.2.tgz 0ms (cache hit)
+734 http cache @prisma/client@https://registry.npmjs.org/@prisma/client/-/client-7.3.0.tgz 0ms (cache hit)
+735 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 0ms (cache hit)
+736 http cache @types/uuid@https://registry.npmjs.org/@types/uuid/-/uuid-9.0.8.tgz 0ms (cache hit)
+737 http cache @prisma/client-runtime-utils@https://registry.npmjs.org/@prisma/client-runtime-utils/-/client-runtime-utils-7.3.0.tgz 0ms (cache hit)
+738 http cache @types/serve-static@https://registry.npmjs.org/@types/serve-static/-/serve-static-1.15.10.tgz 0ms (cache hit)
+739 http cache @types/express@https://registry.npmjs.org/@types/express/-/express-4.17.25.tgz 0ms (cache hit)
+740 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-20.19.31.tgz 0ms (cache hit)
+741 http cache @types/express-serve-static-core@https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-4.19.8.tgz 0ms (cache hit)
+742 http cache @prisma/engines-version@https://registry.npmjs.org/@prisma/engines-version/-/engines-version-7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7.tgz 0ms (cache hit)
+743 http cache @prisma/debug@https://registry.npmjs.org/@prisma/debug/-/debug-6.19.2.tgz 0ms (cache hit)
+744 http cache zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 0ms (cache hit)
+745 http cache @prisma/config@https://registry.npmjs.org/@prisma/config/-/config-6.19.2.tgz 0ms (cache hit)
+746 http cache uuid@https://registry.npmjs.org/uuid/-/uuid-9.0.1.tgz 0ms (cache hit)
+747 http cache type-is@https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 0ms (cache hit)
+748 http cache serve-static@https://registry.npmjs.org/serve-static/-/serve-static-1.16.3.tgz 0ms (cache hit)
+749 http cache send@https://registry.npmjs.org/send/-/send-0.19.2.tgz 0ms (cache hit)
+750 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz 0ms (cache hit)
+751 http cache prisma@https://registry.npmjs.org/prisma/-/prisma-6.19.2.tgz 0ms (cache hit)
+752 http cache raw-body@https://registry.npmjs.org/raw-body/-/raw-body-2.5.3.tgz 0ms (cache hit)
+753 http cache path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-0.1.12.tgz 0ms (cache hit)
+754 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+755 silly tarball no local data for @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-6.19.2.tgz. Extracting by manifest.
+756 http cache media-typer@https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 0ms (cache hit)
+757 silly tarball no local data for @prisma/engines@https://registry.npmjs.org/@prisma/engines/-/engines-6.19.2.tgz. Extracting by manifest.
+758 http cache negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 0ms (cache hit)
+759 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz 0ms (cache hit)
+760 http cache fresh@https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz 0ms (cache hit)
+761 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+762 http cache finalhandler@https://registry.npmjs.org/finalhandler/-/finalhandler-1.3.2.tgz 0ms (cache hit)
+763 http cache express@https://registry.npmjs.org/express/-/express-4.22.1.tgz 0ms (cache hit)
+764 http cache cookie-signature@https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.0.7.tgz 0ms (cache hit)
+765 http cache dotenv@https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz 0ms (cache hit)
+766 http cache content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz 0ms (cache hit)
+767 http cache merge-descriptors@https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.3.tgz 0ms (cache hit)
+768 http cache bcryptjs@https://registry.npmjs.org/bcryptjs/-/bcryptjs-2.4.3.tgz 0ms (cache hit)
+769 http cache body-parser@https://registry.npmjs.org/body-parser/-/body-parser-1.20.4.tgz 0ms (cache hit)
+770 http cache helmet@https://registry.npmjs.org/helmet/-/helmet-7.2.0.tgz 0ms (cache hit)
+771 http cache accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 0ms (cache hit)
+772 http cache @types/send@https://registry.npmjs.org/@types/send/-/send-0.17.6.tgz 0ms (cache hit)
+773 http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+774 http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+775 http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+776 http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+777 http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+778 http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+779 http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+780 http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+781 silly tarball no local data for @prisma/fetch-engine@https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-6.19.2.tgz. Extracting by manifest.
+782 silly tarball no local data for @types/mime@https://registry.npmjs.org/@types/mime/-/mime-1.3.5.tgz. Extracting by manifest.
+783 silly tarball no local data for mime@https://registry.npmjs.org/mime/-/mime-1.6.0.tgz. Extracting by manifest.
+784 silly tarball no local data for destroy@https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz. Extracting by manifest.
+785 silly tarball no local data for utils-merge@https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz. Extracting by manifest.
+786 silly tarball no local data for array-flatten@https://registry.npmjs.org/array-flatten/-/array-flatten-1.1.1.tgz. Extracting by manifest.
+787 silly tarball no local data for methods@https://registry.npmjs.org/methods/-/methods-1.1.2.tgz. Extracting by manifest.
+788 silly tarball no local data for @prisma/client-runtime-utils@https://registry.npmjs.org/@prisma/client-runtime-utils/-/client-runtime-utils-7.3.0.tgz. Extracting by manifest.
+789 silly tarball no local data for @prisma/client@https://registry.npmjs.org/@prisma/client/-/client-7.3.0.tgz. Extracting by manifest.
+790 silly tarball no local data for @types/serve-static@https://registry.npmjs.org/@types/serve-static/-/serve-static-1.15.10.tgz. Extracting by manifest.
+791 silly tarball no local data for @types/express@https://registry.npmjs.org/@types/express/-/express-4.17.25.tgz. Extracting by manifest.
+792 silly tarball no local data for @types/uuid@https://registry.npmjs.org/@types/uuid/-/uuid-9.0.8.tgz. Extracting by manifest.
+793 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-20.19.31.tgz. Extracting by manifest.
+794 silly tarball no local data for @types/express-serve-static-core@https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-4.19.8.tgz. Extracting by manifest.
+795 silly tarball no local data for @prisma/engines-version@https://registry.npmjs.org/@prisma/engines-version/-/engines-version-7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7.tgz. Extracting by manifest.
+796 silly tarball no local data for @prisma/debug@https://registry.npmjs.org/@prisma/debug/-/debug-6.19.2.tgz. Extracting by manifest.
+797 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz. Extracting by manifest.
+798 silly tarball no local data for @prisma/config@https://registry.npmjs.org/@prisma/config/-/config-6.19.2.tgz. Extracting by manifest.
+799 silly tarball no local data for uuid@https://registry.npmjs.org/uuid/-/uuid-9.0.1.tgz. Extracting by manifest.
+800 silly tarball no local data for type-is@https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz. Extracting by manifest.
+801 silly tarball no local data for serve-static@https://registry.npmjs.org/serve-static/-/serve-static-1.16.3.tgz. Extracting by manifest.
+802 silly tarball no local data for send@https://registry.npmjs.org/send/-/send-0.19.2.tgz. Extracting by manifest.
+803 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz. Extracting by manifest.
+804 silly tarball no local data for raw-body@https://registry.npmjs.org/raw-body/-/raw-body-2.5.3.tgz. Extracting by manifest.
+805 silly tarball no local data for path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-0.1.12.tgz. Extracting by manifest.
+806 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+807 silly tarball no local data for prisma@https://registry.npmjs.org/prisma/-/prisma-6.19.2.tgz. Extracting by manifest.
+808 silly tarball no local data for media-typer@https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz. Extracting by manifest.
+809 silly tarball no local data for negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz. Extracting by manifest.
+810 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz. Extracting by manifest.
+811 silly tarball no local data for fresh@https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz. Extracting by manifest.
+812 silly tarball no local data for finalhandler@https://registry.npmjs.org/finalhandler/-/finalhandler-1.3.2.tgz. Extracting by manifest.
+813 silly tarball no local data for express@https://registry.npmjs.org/express/-/express-4.22.1.tgz. Extracting by manifest.
+814 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+815 silly tarball no local data for cookie-signature@https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.0.7.tgz. Extracting by manifest.
+816 silly tarball no local data for content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz. Extracting by manifest.
+817 silly tarball no local data for merge-descriptors@https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.3.tgz. Extracting by manifest.
+818 silly tarball no local data for bcryptjs@https://registry.npmjs.org/bcryptjs/-/bcryptjs-2.4.3.tgz. Extracting by manifest.
+819 silly tarball no local data for body-parser@https://registry.npmjs.org/body-parser/-/body-parser-1.20.4.tgz. Extracting by manifest.
+820 silly tarball no local data for helmet@https://registry.npmjs.org/helmet/-/helmet-7.2.0.tgz. Extracting by manifest.
+821 silly tarball no local data for accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz. Extracting by manifest.
+822 silly tarball no local data for @types/send@https://registry.npmjs.org/@types/send/-/send-0.17.6.tgz. Extracting by manifest.
+823 http fetch GET 200 https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz 62ms (cache miss)
+824 http fetch GET 200 https://registry.npmjs.org/mime/-/mime-1.6.0.tgz 83ms (cache miss)
+825 http fetch GET 200 https://registry.npmjs.org/@types/mime/-/mime-1.3.5.tgz 96ms (cache miss)
+826 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 119ms
+827 silly audit report {}
+828 http fetch GET 200 https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-4.19.8.tgz 116ms (cache miss)
+829 http fetch GET 200 https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-6.19.2.tgz 140ms (cache miss)
+830 http fetch GET 200 https://registry.npmjs.org/@prisma/engines/-/engines-6.19.2.tgz 147ms (cache miss)
+831 http fetch GET 200 https://registry.npmjs.org/@prisma/engines-version/-/engines-version-7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7.tgz 161ms (cache miss)
+832 http fetch GET 200 https://registry.npmjs.org/@prisma/get-platform/-/get-platform-6.19.2.tgz 170ms (cache miss)
+833 http fetch GET 200 https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz 195ms (cache miss)
+834 http fetch GET 200 https://registry.npmjs.org/@prisma/debug/-/debug-6.19.2.tgz 205ms (cache miss)
+835 http fetch GET 200 https://registry.npmjs.org/array-flatten/-/array-flatten-1.1.1.tgz 208ms (cache miss)
+836 http fetch GET 200 https://registry.npmjs.org/uuid/-/uuid-9.0.1.tgz 210ms (cache miss)
+837 http fetch GET 200 https://registry.npmjs.org/methods/-/methods-1.1.2.tgz 219ms (cache miss)
+838 http fetch GET 200 https://registry.npmjs.org/@prisma/config/-/config-6.19.2.tgz 220ms (cache miss)
+839 http fetch GET 200 https://registry.npmjs.org/serve-static/-/serve-static-1.16.3.tgz 246ms (cache miss)
+840 http fetch GET 200 https://registry.npmjs.org/@types/uuid/-/uuid-9.0.8.tgz 263ms (cache miss)
+841 http fetch GET 200 https://registry.npmjs.org/@prisma/client-runtime-utils/-/client-runtime-utils-7.3.0.tgz 265ms (cache miss)
+842 http fetch GET 200 https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 278ms (cache miss)
+843 http fetch GET 200 https://registry.npmjs.org/raw-body/-/raw-body-2.5.3.tgz 279ms (cache miss)
+844 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz 288ms (cache miss)
+845 http fetch GET 200 https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz 333ms (cache miss)
+846 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 342ms (cache miss)
+847 http fetch GET 200 https://registry.npmjs.org/finalhandler/-/finalhandler-1.3.2.tgz 342ms (cache miss)
+848 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 359ms (cache miss)
+849 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 367ms (cache miss)
+850 http fetch GET 200 https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.0.7.tgz 411ms (cache miss)
+851 http fetch GET 200 https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.3.tgz 423ms (cache miss)
+852 http fetch GET 200 https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-0.1.12.tgz 453ms (cache miss)
+853 http fetch GET 200 https://registry.npmjs.org/helmet/-/helmet-7.2.0.tgz 500ms (cache miss)
+854 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz 531ms (cache miss)
+855 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 530ms (cache miss)
+856 http fetch GET 200 https://registry.npmjs.org/bcryptjs/-/bcryptjs-2.4.3.tgz 560ms (cache miss)
+857 http fetch GET 200 https://registry.npmjs.org/body-parser/-/body-parser-1.20.4.tgz 565ms (cache miss)
+858 http fetch GET 200 https://registry.npmjs.org/express/-/express-4.22.1.tgz 572ms (cache miss)
+859 http fetch GET 200 https://registry.npmjs.org/@types/serve-static/-/serve-static-1.15.10.tgz 592ms (cache miss)
+860 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 595ms (cache miss)
+861 http fetch GET 200 https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz 593ms (cache miss)
+862 http fetch GET 200 https://registry.npmjs.org/@types/send/-/send-0.17.6.tgz 596ms (cache miss)
+863 http fetch GET 200 https://registry.npmjs.org/@types/express/-/express-4.17.25.tgz 612ms (cache miss)
+864 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 611ms (cache miss)
+865 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-20.19.31.tgz 831ms (cache miss)
+866 http fetch GET 200 https://registry.npmjs.org/send/-/send-0.19.2.tgz 1005ms (cache miss)
+867 http fetch GET 200 https://registry.npmjs.org/@prisma/client/-/client-7.3.0.tgz 3619ms (cache miss)
+868 http fetch GET 200 https://registry.npmjs.org/prisma/-/prisma-6.19.2.tgz 4711ms (cache miss)
+869 info run prisma@6.19.2 preinstall node_modules/prisma node scripts/preinstall-entry.js
+870 info run prisma@6.19.2 preinstall { code: 0, signal: null }
+871 info run @prisma/engines@6.19.2 postinstall node_modules/@prisma/engines node scripts/postinstall.js
+872 info run @prisma/engines@6.19.2 postinstall { code: 0, signal: null }
+873 silly ADD node_modules/@types/mime
+874 silly ADD node_modules/mime
+875 silly ADD node_modules/destroy
+876 silly ADD node_modules/utils-merge
+877 silly ADD node_modules/methods
+878 silly ADD node_modules/array-flatten
+879 silly ADD node_modules/@prisma/client-runtime-utils
+880 silly ADD node_modules/@prisma/client
+881 silly ADD node_modules/fsevents
+882 silly ADD
+883 silly ADD
+884 silly ADD
+885 silly ADD
+886 silly ADD
+887 silly CHANGE node_modules/@types/uuid
+888 silly CHANGE node_modules/@types/serve-static
+889 silly ADD node_modules/@types/serve-static/node_modules/@types/send
+890 silly CHANGE node_modules/@types/express-serve-static-core
+891 silly REMOVE node_modules/@types/react
+892 silly CHANGE node_modules/@types/node
+893 silly CHANGE node_modules/@types/express
+894 silly CHANGE node_modules/@prisma/engines
+895 silly REMOVE node_modules/@prisma/engines/node_modules/@prisma/get-platform
+896 silly REMOVE node_modules/@prisma/studio-core
+897 silly CHANGE node_modules/@prisma/config
+898 silly CHANGE node_modules/@prisma/get-platform
+899 silly REMOVE node_modules/@prisma/get-platform/node_modules/@prisma/debug
+900 silly REMOVE node_modules/@prisma/query-plan-executor
+901 silly CHANGE node_modules/@prisma/engines-version
+902 silly CHANGE node_modules/@prisma/fetch-engine
+903 silly REMOVE node_modules/@prisma/fetch-engine/node_modules/@prisma/get-platform
+904 silly REMOVE node_modules/@prisma/dev
+905 silly CHANGE node_modules/@prisma/debug
+906 silly REMOVE node_modules/@mrleebo/prisma-ast
+907 silly REMOVE node_modules/@hono/node-server
+908 silly REMOVE node_modules/@electric-sql/pglite-socket
+909 silly REMOVE node_modules/@electric-sql/pglite
+910 silly REMOVE node_modules/@electric-sql/pglite-tools
+911 silly REMOVE node_modules/@chevrotain/utils
+912 silly REMOVE node_modules/zeptomatch
+913 silly REMOVE node_modules/@chevrotain/gast
+914 silly CHANGE node_modules/zod
+915 silly REMOVE node_modules/@chevrotain/cst-dts-gen
+916 silly REMOVE node_modules/@chevrotain/types
+917 silly REMOVE node_modules/wrappy
+918 silly REMOVE node_modules/which
+919 silly CHANGE node_modules/uuid
+920 silly REMOVE node_modules/valibot
+921 silly CHANGE node_modules/undici-types
+922 silly CHANGE node_modules/type-is
+923 silly REMOVE node_modules/std-env
+924 silly REMOVE node_modules/router
+925 silly REMOVE node_modules/sqlstring
+926 silly REMOVE node_modules/signal-exit
+927 silly REMOVE node_modules/shebang-regex
+928 silly CHANGE node_modules/raw-body
+929 silly REMOVE node_modules/shebang-command
+930 silly CHANGE node_modules/serve-static
+931 silly REMOVE node_modules/seq-queue
+932 silly CHANGE node_modules/send
+933 silly ADD node_modules/send/node_modules/debug
+934 silly ADD node_modules/send/node_modules/debug/node_modules/ms
+935 silly REMOVE node_modules/scheduler
+936 silly REMOVE node_modules/retry
+937 silly REMOVE node_modules/regexp-to-ast
+938 silly REMOVE node_modules/remeda
+939 silly REMOVE node_modules/proper-lockfile
+940 silly REMOVE node_modules/proper-lockfile/node_modules/signal-exit
+941 silly REMOVE node_modules/react-dom
+942 silly REMOVE node_modules/react
+943 silly REMOVE node_modules/postgres
+944 silly CHANGE node_modules/prisma
+945 silly REMOVE node_modules/once
+946 silly REMOVE node_modules/path-key
+947 silly CHANGE node_modules/path-to-regexp
+948 silly REMOVE node_modules/mysql2
+949 silly REMOVE node_modules/named-placeholders
+950 silly CHANGE node_modules/negotiator
+951 silly REMOVE node_modules/long
+952 silly CHANGE node_modules/media-typer
+953 silly REMOVE node_modules/lru.min
+954 silly CHANGE node_modules/mime-types
+955 silly CHANGE node_modules/merge-descriptors
+956 silly CHANGE node_modules/mime-db
+957 silly REMOVE node_modules/is-property
+958 silly REMOVE node_modules/lodash
+959 silly REMOVE node_modules/lilconfig
+960 silly REMOVE node_modules/is-promise
+961 silly REMOVE node_modules/isexe
+962 silly REMOVE node_modules/grammex
+963 silly REMOVE node_modules/hono
+964 silly CHANGE node_modules/iconv-lite
+965 silly CHANGE node_modules/helmet
+966 silly REMOVE node_modules/http-status-codes
+967 silly REMOVE node_modules/graphmatch
+968 silly REMOVE node_modules/get-port-please
+969 silly REMOVE node_modules/graceful-fs
+970 silly REMOVE node_modules/generate-function
+971 silly CHANGE node_modules/fresh
+972 silly REMOVE node_modules/foreground-child
+973 silly CHANGE node_modules/finalhandler
+974 silly ADD node_modules/finalhandler/node_modules/ms
+975 silly ADD node_modules/finalhandler/node_modules/debug
+976 silly CHANGE node_modules/express
+977 silly ADD node_modules/express/node_modules/ms
+978 silly ADD node_modules/express/node_modules/debug
+979 silly CHANGE node_modules/cookie-signature
+980 silly CHANGE node_modules/dotenv
+981 silly REMOVE node_modules/cross-spawn
+982 silly REMOVE node_modules/csstype
+983 silly REMOVE node_modules/chevrotain
+984 silly CHANGE node_modules/content-disposition
+985 silly REMOVE node_modules/c12/node_modules/dotenv
+986 silly CHANGE node_modules/bcryptjs
+987 silly CHANGE node_modules/body-parser
+988 silly ADD node_modules/body-parser/node_modules/ms
+989 silly ADD node_modules/body-parser/node_modules/debug
+990 silly REMOVE node_modules/aws-ssl-profiles
+991 silly CHANGE node_modules/accepts
+992 verbose cwd /Applications/Shadow Operator/prospecting-api
+993 verbose os Darwin 24.1.0
+994 verbose node v22.14.0
+995 verbose npm  v10.9.2
+996 verbose exit 0
+997 info ok

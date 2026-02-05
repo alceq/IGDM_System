@@ -1,0 +1,86 @@
+version: '3.8'
+
+services:
+  # Base Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: mercury_postgres
+    environment:
+      POSTGRES_USER: mercury_user
+      POSTGRES_PASSWORD: mercury_password
+      POSTGRES_DB: mercury_crm
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U mercury_user" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Metrics & Events Database
+  timescale:
+    image: timescale/timescaledb:latest-pg15
+    container_name: mercury_timescale
+    environment:
+      POSTGRES_USER: mercury_admin
+      POSTGRES_PASSWORD: mercury_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - timescale_data:/var/lib/postgresql/data
+
+  # Secrets Management
+  vault:
+    image: hashicorp/vault:1.13
+    container_name: mercury_vault
+    ports:
+      - "8200:8200"
+    environment:
+      VAULT_DEV_ROOT_TOKEN_ID: root
+    cap_add:
+      - IPC_LOCK
+    entrypoint: vault server -dev
+
+  # Identity Provider
+  keycloak:
+    image: quay.io/keycloak/keycloak:21.1
+    container_name: mercury_keycloak
+    environment:
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+    command: start-dev
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+
+  # Message Broker & Cache
+  redis:
+    image: redis:7.0-alpine
+    container_name: mercury_redis
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes
+
+  # Observability
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: mercury_prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: mercury_grafana
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+
+volumes:
+  postgres_data:
+  timescale_data:

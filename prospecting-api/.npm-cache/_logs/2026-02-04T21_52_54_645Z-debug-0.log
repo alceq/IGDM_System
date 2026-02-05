@@ -1,0 +1,454 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Applications/Shadow Operator/prospecting-api/.npmrc
+5 silly config load:file:/Users/angellalcequiez/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install prisma@5 @prisma/client@5
+8 verbose argv "install" "--cache" "./.npm-cache" "prisma@5" "@prisma/client@5"
+9 verbose logfile logs-max:10 dir:/Applications/Shadow Operator/prospecting-api/.npm-cache/_logs/2026-02-04T21_52_54_645Z-
+10 verbose logfile /Applications/Shadow Operator/prospecting-api/.npm-cache/_logs/2026-02-04T21_52_54_645Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @prisma/client@5
+15 silly packumentCache full:https://registry.npmjs.org/@prisma%2fclient cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+17 http cache https://registry.npmjs.org/@prisma%2fclient 133ms (cache hit)
+18 silly packumentCache full:https://registry.npmjs.org/@prisma%2fclient set size:66479789 disposed:false
+19 silly fetch manifest prisma@5
+20 silly packumentCache full:https://registry.npmjs.org/prisma cache-miss
+21 http cache https://registry.npmjs.org/prisma 52ms (cache hit)
+22 silly packumentCache full:https://registry.npmjs.org/prisma set size:42337317 disposed:false
+23 silly placeDep ROOT @prisma/client@5.22.0 REPLACE for: prospecting-api@1.0.0 want: 5
+24 silly placeDep ROOT prisma@5.22.0 REPLACE for: prospecting-api@1.0.0 want: 5
+25 silly fetch manifest @prisma/engines@5.22.0
+26 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines cache-miss
+27 http cache https://registry.npmjs.org/@prisma%2fengines 40ms (cache hit)
+28 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines set size:21358356 disposed:false
+29 silly placeDep ROOT @prisma/engines@5.22.0 OK for: prisma@5.22.0 want: 5.22.0
+30 silly fetch manifest @prisma/debug@5.22.0
+31 silly packumentCache full:https://registry.npmjs.org/@prisma%2fdebug cache-miss
+32 silly fetch manifest @prisma/fetch-engine@5.22.0
+33 silly packumentCache full:https://registry.npmjs.org/@prisma%2ffetch-engine cache-miss
+34 silly fetch manifest @prisma/get-platform@5.22.0
+35 silly packumentCache full:https://registry.npmjs.org/@prisma%2fget-platform cache-miss
+36 silly fetch manifest @prisma/engines-version@5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2
+37 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines-version cache-miss
+38 http cache https://registry.npmjs.org/@prisma%2fengines-version 22ms (cache hit)
+39 silly packumentCache full:https://registry.npmjs.org/@prisma%2fengines-version set size:9831416 disposed:false
+40 http cache https://registry.npmjs.org/@prisma%2fdebug 79ms (cache hit)
+41 silly packumentCache full:https://registry.npmjs.org/@prisma%2fdebug set size:28328910 disposed:false
+42 http cache https://registry.npmjs.org/@prisma%2ffetch-engine 237ms (cache hit)
+43 silly packumentCache full:https://registry.npmjs.org/@prisma%2ffetch-engine set size:31845763 disposed:false
+44 http cache https://registry.npmjs.org/@prisma%2fget-platform 397ms (cache hit)
+45 silly packumentCache full:https://registry.npmjs.org/@prisma%2fget-platform set size:27989238 disposed:false
+46 silly placeDep ROOT @prisma/debug@5.22.0 OK for: @prisma/engines@5.22.0 want: 5.22.0
+47 silly placeDep ROOT @prisma/engines-version@5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2 OK for: @prisma/engines@5.22.0 want: 5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2
+48 silly placeDep ROOT @prisma/fetch-engine@5.22.0 OK for: @prisma/engines@5.22.0 want: 5.22.0
+49 silly placeDep ROOT @prisma/get-platform@5.22.0 OK for: @prisma/engines@5.22.0 want: 5.22.0
+50 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/c12' ]
+51 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/citty' ]
+52 silly reify mark retired [
+52 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/confbox'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/consola'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/deepmerge-ts'
+54 silly reify ]
+55 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/defu' ]
+56 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/destr' ]
+57 silly reify mark retired [
+57 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/empathic'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/fast-check'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/exsolve'
+59 silly reify ]
+60 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/effect' ]
+61 silly reify mark retired [
+61 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/giget',
+61 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/giget'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/jiti',
+62 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/jiti'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/node-fetch-native'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/nypm',
+64 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/nypm'
+64 silly reify ]
+65 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/ohash' ]
+66 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/pathe' ]
+67 silly reify mark retired [
+67 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/perfect-debounce'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/prisma',
+68 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/prisma'
+68 silly reify ]
+69 silly reify mark retired [
+69 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/pkg-types'
+69 silly reify ]
+70 silly reify mark retired [ '/Applications/Shadow Operator/prospecting-api/node_modules/rc9' ]
+71 silly reify mark retired [
+71 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/pure-rand'
+71 silly reify ]
+72 silly reify mark retired [
+72 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/tinyexec'
+72 silly reify ]
+73 silly reify mark retired [
+73 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/client'
+73 silly reify ]
+74 silly reify mark retired [
+74 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/debug'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/client-runtime-utils'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/config'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/fetch-engine'
+78 silly reify ]
+79 silly reify mark retired [
+79 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines-version'
+79 silly reify ]
+80 silly reify mark retired [
+80 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@standard-schema/spec'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/get-platform'
+81 silly reify ]
+82 silly reify moves {
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/c12': '/Applications/Shadow Operator/prospecting-api/node_modules/.c12-UawApUWG',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/citty': '/Applications/Shadow Operator/prospecting-api/node_modules/.citty-n1YbD8D4',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/confbox': '/Applications/Shadow Operator/prospecting-api/node_modules/.confbox-TxAzYTqZ',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/consola': '/Applications/Shadow Operator/prospecting-api/node_modules/.consola-1p1Xf2Jm',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/deepmerge-ts': '/Applications/Shadow Operator/prospecting-api/node_modules/.deepmerge-ts-MYc1k7Lp',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/defu': '/Applications/Shadow Operator/prospecting-api/node_modules/.defu-T96miuhv',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/destr': '/Applications/Shadow Operator/prospecting-api/node_modules/.destr-KQumf0kt',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/empathic': '/Applications/Shadow Operator/prospecting-api/node_modules/.empathic-6dX1ootf',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/fast-check': '/Applications/Shadow Operator/prospecting-api/node_modules/.fast-check-166mv6YM',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/exsolve': '/Applications/Shadow Operator/prospecting-api/node_modules/.exsolve-KdpG4OPz',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/effect': '/Applications/Shadow Operator/prospecting-api/node_modules/.effect-TdtFOw7p',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/giget': '/Applications/Shadow Operator/prospecting-api/node_modules/.giget-FhQILXqT',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/giget': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.giget-FuVPAeEa',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/jiti': '/Applications/Shadow Operator/prospecting-api/node_modules/.jiti-gVJm9uC2',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/jiti': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.jiti-hlCtrm8L',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/node-fetch-native': '/Applications/Shadow Operator/prospecting-api/node_modules/.node-fetch-native-5FWaCbf1',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/nypm': '/Applications/Shadow Operator/prospecting-api/node_modules/.nypm-VnJ8gM3g',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/nypm': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.nypm-OGp11TXC',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/ohash': '/Applications/Shadow Operator/prospecting-api/node_modules/.ohash-1BYOn6iw',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/pathe': '/Applications/Shadow Operator/prospecting-api/node_modules/.pathe-9XpqcwiP',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/perfect-debounce': '/Applications/Shadow Operator/prospecting-api/node_modules/.perfect-debounce-VTFrwQAk',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/prisma': '/Applications/Shadow Operator/prospecting-api/node_modules/.prisma-fMdGFsLJ',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/prisma': '/Applications/Shadow Operator/prospecting-api/node_modules/.bin/.prisma-8RG7wiEk',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/pkg-types': '/Applications/Shadow Operator/prospecting-api/node_modules/.pkg-types-PYudCf8W',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/rc9': '/Applications/Shadow Operator/prospecting-api/node_modules/.rc9-X5ph9UwS',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/pure-rand': '/Applications/Shadow Operator/prospecting-api/node_modules/.pure-rand-1DIQZQU3',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/tinyexec': '/Applications/Shadow Operator/prospecting-api/node_modules/.tinyexec-nDnw9HV8',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/client': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.client-JPBDPpIb',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/debug': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.debug-BGkaW9hV',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/client-runtime-utils': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.client-runtime-utils-u7O5kqlQ',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.engines-4jX7oLnK',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/config': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.config-90RBEeTM',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/fetch-engine': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.fetch-engine-V7ARf5YP',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/engines-version': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.engines-version-LIFe5Z9j',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@standard-schema/spec': '/Applications/Shadow Operator/prospecting-api/node_modules/@standard-schema/.spec-jATH06vb',
+82 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/get-platform': '/Applications/Shadow Operator/prospecting-api/node_modules/@prisma/.get-platform-ia1i6Vsl'
+82 silly reify }
+83 silly audit bulk request {
+83 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+83 silly audit   '@ioredis/commands': [ '1.5.0' ],
+83 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+83 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+83 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+83 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-arm64': [ '3.0.3' ],
+83 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-x64': [ '3.0.3' ],
+83 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm': [ '3.0.3' ],
+83 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm64': [ '3.0.3' ],
+83 silly audit   '@msgpackr-extract/msgpackr-extract-linux-x64': [ '3.0.3' ],
+83 silly audit   '@msgpackr-extract/msgpackr-extract-win32-x64': [ '3.0.3' ],
+83 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+83 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+83 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+83 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+83 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+83 silly audit   '@types/body-parser': [ '1.19.6' ],
+83 silly audit   '@types/connect': [ '3.4.38' ],
+83 silly audit   '@types/cors': [ '2.8.19' ],
+83 silly audit   '@types/express': [ '4.17.25' ],
+83 silly audit   '@types/express-serve-static-core': [ '4.19.8' ],
+83 silly audit   '@types/http-errors': [ '2.0.5' ],
+83 silly audit   '@types/jsonwebtoken': [ '9.0.10' ],
+83 silly audit   '@types/mime': [ '1.3.5' ],
+83 silly audit   '@types/ms': [ '2.1.0' ],
+83 silly audit   '@types/node': [ '20.19.31' ],
+83 silly audit   '@types/qs': [ '6.14.0' ],
+83 silly audit   '@types/range-parser': [ '1.2.7' ],
+83 silly audit   '@types/send': [ '1.2.1', '0.17.6' ],
+83 silly audit   '@types/serve-static': [ '1.15.10' ],
+83 silly audit   '@types/uuid': [ '9.0.8' ],
+83 silly audit   accepts: [ '1.3.8' ],
+83 silly audit   acorn: [ '8.15.0' ],
+83 silly audit   'acorn-walk': [ '8.3.4' ],
+83 silly audit   anymatch: [ '3.1.3' ],
+83 silly audit   arg: [ '4.1.3' ],
+83 silly audit   'array-flatten': [ '1.1.1' ],
+83 silly audit   'balanced-match': [ '1.0.2' ],
+83 silly audit   'basic-auth': [ '2.0.1' ],
+83 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+83 silly audit   bcryptjs: [ '2.4.3' ],
+83 silly audit   'binary-extensions': [ '2.3.0' ],
+83 silly audit   'body-parser': [ '1.20.4' ],
+83 silly audit   'brace-expansion': [ '1.1.12' ],
+83 silly audit   braces: [ '3.0.3' ],
+83 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+83 silly audit   bullmq: [ '5.67.2' ],
+83 silly audit   uuid: [ '11.1.0', '9.0.1' ],
+83 silly audit   bytes: [ '3.1.2' ],
+83 silly audit   chokidar: [ '3.6.0' ],
+83 silly audit   readdirp: [ '3.6.0' ],
+83 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+83 silly audit   'call-bound': [ '1.0.4' ],
+83 silly audit   'cluster-key-slot': [ '1.1.2' ],
+83 silly audit   'concat-map': [ '0.0.1' ],
+83 silly audit   'content-disposition': [ '0.5.4' ],
+83 silly audit   'content-type': [ '1.0.5' ],
+83 silly audit   cookie: [ '0.7.2' ],
+83 silly audit   'cookie-signature': [ '1.0.7' ],
+83 silly audit   cors: [ '2.8.6' ],
+83 silly audit   'create-require': [ '1.1.1' ],
+83 silly audit   'cron-parser': [ '4.9.0' ],
+83 silly audit   debug: [ '2.6.9', '4.4.3' ],
+83 silly audit   denque: [ '2.1.0' ],
+83 silly audit   depd: [ '2.0.0' ],
+83 silly audit   destroy: [ '1.2.0' ],
+83 silly audit   'detect-libc': [ '2.1.2' ],
+83 silly audit   diff: [ '4.0.4' ],
+83 silly audit   dotenv: [ '16.6.1' ],
+83 silly audit   'dunder-proto': [ '1.0.1' ],
+83 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+83 silly audit   'ee-first': [ '1.1.1' ],
+83 silly audit   encodeurl: [ '2.0.0' ],
+83 silly audit   'es-define-property': [ '1.0.1' ],
+83 silly audit   'es-errors': [ '1.3.0' ],
+83 silly audit   'es-object-atoms': [ '1.1.1' ],
+83 silly audit   'escape-html': [ '1.0.3' ],
+83 silly audit   etag: [ '1.8.1' ],
+83 silly audit   express: [ '4.22.1' ],
+83 silly audit   'fill-range': [ '7.1.1' ],
+83 silly audit   finalhandler: [ '1.3.2' ],
+83 silly audit   forwarded: [ '0.2.0' ],
+83 silly audit   fresh: [ '0.5.2' ],
+83 silly audit   fsevents: [ '2.3.3' ],
+83 silly audit   'function-bind': [ '1.1.2' ],
+83 silly audit   'get-intrinsic': [ '1.3.0' ],
+83 silly audit   'get-proto': [ '1.0.1' ],
+83 silly audit   'glob-parent': [ '5.1.2' ],
+83 silly audit   gopd: [ '1.2.0' ],
+83 silly audit   'has-flag': [ '3.0.0' ],
+83 silly audit   'has-symbols': [ '1.1.0' ],
+83 silly audit   hasown: [ '2.0.2' ],
+83 silly audit   helmet: [ '7.2.0' ],
+83 silly audit   'http-errors': [ '2.0.1' ],
+83 silly audit   'iconv-lite': [ '0.4.24' ],
+83 silly audit   'ignore-by-default': [ '1.0.1' ],
+83 silly audit   inherits: [ '2.0.4' ],
+83 silly audit   ioredis: [ '5.9.2' ],
+83 silly audit   ms: [ '2.1.3', '2.0.0' ],
+83 silly audit   'ipaddr.js': [ '1.9.1' ],
+83 silly audit   'is-binary-path': [ '2.1.0' ],
+83 silly audit   'is-extglob': [ '2.1.1' ],
+83 silly audit   'is-glob': [ '4.0.3' ],
+83 silly audit   'is-number': [ '7.0.0' ],
+83 silly audit   jsonwebtoken: [ '9.0.3' ],
+83 silly audit   jwa: [ '2.0.1' ],
+83 silly audit   jws: [ '4.0.1' ],
+83 silly audit   'lodash.defaults': [ '4.2.0' ],
+83 silly audit   'lodash.includes': [ '4.3.0' ],
+83 silly audit   'lodash.isarguments': [ '3.1.0' ],
+83 silly audit   'lodash.isboolean': [ '3.0.3' ],
+83 silly audit   'lodash.isinteger': [ '4.0.4' ],
+83 silly audit   'lodash.isnumber': [ '3.0.3' ],
+83 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+83 silly audit   'lodash.isstring': [ '4.0.1' ],
+83 silly audit   'lodash.once': [ '4.1.1' ],
+83 silly audit   luxon: [ '3.7.2' ],
+83 silly audit   'make-error': [ '1.3.6' ],
+83 silly audit   'math-intrinsics': [ '1.1.0' ],
+83 silly audit   'media-typer': [ '0.3.0' ],
+83 silly audit   'merge-descriptors': [ '1.0.3' ],
+83 silly audit   methods: [ '1.1.2' ],
+83 silly audit   mime: [ '1.6.0' ],
+83 silly audit   'mime-db': [ '1.52.0' ],
+83 silly audit   'mime-types': [ '2.1.35' ],
+83 silly audit   minimatch: [ '3.1.2' ],
+83 silly audit   morgan: [ '1.10.1' ],
+83 silly audit   'on-finished': [ '2.3.0', '2.4.1' ],
+83 silly audit   msgpackr: [ '1.11.5' ],
+83 silly audit   'msgpackr-extract': [ '3.0.3' ],
+83 silly audit   negotiator: [ '0.6.3' ],
+83 silly audit   'node-abort-controller': [ '3.1.1' ],
+83 silly audit   'node-gyp-build-optional-packages': [ '5.2.2' ],
+83 silly audit   nodemon: [ '3.1.11' ],
+83 silly audit   'normalize-path': [ '3.0.0' ],
+83 silly audit   'object-assign': [ '4.1.1' ],
+83 silly audit   'object-inspect': [ '1.13.4' ],
+83 silly audit   'on-headers': [ '1.1.0' ],
+83 silly audit   parseurl: [ '1.3.3' ],
+83 silly audit   'path-to-regexp': [ '0.1.12' ],
+83 silly audit   picomatch: [ '2.3.1' ],
+83 silly audit   'proxy-addr': [ '2.0.7' ],
+83 silly audit   'pstree.remy': [ '1.1.8' ],
+83 silly audit   qs: [ '6.14.1' ],
+83 silly audit   'range-parser': [ '1.2.1' ],
+83 silly audit   'raw-body': [ '2.5.3' ],
+83 silly audit   'redis-errors': [ '1.2.0' ],
+83 silly audit   'redis-parser': [ '3.0.0' ],
+83 silly audit   'safer-buffer': [ '2.1.2' ],
+83 silly audit   semver: [ '7.7.3' ],
+83 silly audit   send: [ '0.19.2' ],
+83 silly audit   'serve-static': [ '1.16.3' ],
+83 silly audit   setprototypeof: [ '1.2.0' ],
+83 silly audit   'side-channel': [ '1.1.0' ],
+83 silly audit   'side-channel-list': [ '1.0.0' ],
+83 silly audit   'side-channel-map': [ '1.0.1' ],
+83 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+83 silly audit   'simple-update-notifier': [ '2.0.0' ],
+83 silly audit   'standard-as-callback': [ '2.1.0' ],
+83 silly audit   statuses: [ '2.0.2' ],
+83 silly audit   'supports-color': [ '5.5.0' ],
+83 silly audit   'to-regex-range': [ '5.0.1' ],
+83 silly audit   toidentifier: [ '1.0.1' ],
+83 silly audit   touch: [ '3.1.1' ],
+83 silly audit   'ts-node': [ '10.9.2' ],
+83 silly audit   tslib: [ '2.8.1' ],
+83 silly audit   'type-is': [ '1.6.18' ],
+83 silly audit   typescript: [ '5.9.3' ],
+83 silly audit   undefsafe: [ '2.0.5' ],
+83 silly audit   'undici-types': [ '6.21.0' ],
+83 silly audit   unpipe: [ '1.0.0' ],
+83 silly audit   'utils-merge': [ '1.0.1' ],
+83 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+83 silly audit   vary: [ '1.1.2' ],
+83 silly audit   yn: [ '3.1.1' ],
+83 silly audit   zod: [ '3.25.76' ],
+83 silly audit   '@prisma/client': [ '5.22.0' ],
+83 silly audit   prisma: [ '5.22.0' ],
+83 silly audit   '@prisma/engines': [ '5.22.0' ],
+83 silly audit   '@prisma/debug': [ '5.22.0' ],
+83 silly audit   '@prisma/engines-version': [ '5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2' ],
+83 silly audit   '@prisma/fetch-engine': [ '5.22.0' ],
+83 silly audit   '@prisma/get-platform': [ '5.22.0' ]
+83 silly audit }
+84 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64
+85 silly reify mark deleted [
+85 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64'
+85 silly reify ]
+86 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64
+87 silly reify mark deleted [
+87 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64'
+87 silly reify ]
+88 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64
+89 silly reify mark deleted [
+89 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64'
+89 silly reify ]
+90 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm
+91 silly reify mark deleted [
+91 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm'
+91 silly reify ]
+92 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-darwin-x64
+93 silly reify mark deleted [
+93 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-darwin-x64'
+93 silly reify ]
+94 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 0ms (cache hit)
+95 http cache @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-5.22.0.tgz 6ms (cache hit)
+96 http cache @prisma/engines-version@https://registry.npmjs.org/@prisma/engines-version/-/engines-version-5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2.tgz 0ms (cache hit)
+97 http cache @prisma/debug@https://registry.npmjs.org/@prisma/debug/-/debug-5.22.0.tgz 0ms (cache hit)
+98 http cache prisma@https://registry.npmjs.org/prisma/-/prisma-5.22.0.tgz 0ms (cache hit)
+99 http cache @prisma/fetch-engine@https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-5.22.0.tgz 0ms (cache hit)
+100 silly tarball no local data for @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-5.22.0.tgz. Extracting by manifest.
+101 http cache @prisma/engines@https://registry.npmjs.org/@prisma/engines/-/engines-5.22.0.tgz 0ms (cache hit)
+102 http cache @prisma/client@https://registry.npmjs.org/@prisma/client/-/client-5.22.0.tgz 0ms (cache hit)
+103 silly tarball no local data for @prisma/engines-version@https://registry.npmjs.org/@prisma/engines-version/-/engines-version-5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2.tgz. Extracting by manifest.
+104 silly tarball no local data for @prisma/debug@https://registry.npmjs.org/@prisma/debug/-/debug-5.22.0.tgz. Extracting by manifest.
+105 silly tarball no local data for prisma@https://registry.npmjs.org/prisma/-/prisma-5.22.0.tgz. Extracting by manifest.
+106 silly tarball no local data for @prisma/fetch-engine@https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-5.22.0.tgz. Extracting by manifest.
+107 silly tarball no local data for @prisma/engines@https://registry.npmjs.org/@prisma/engines/-/engines-5.22.0.tgz. Extracting by manifest.
+108 silly tarball no local data for @prisma/client@https://registry.npmjs.org/@prisma/client/-/client-5.22.0.tgz. Extracting by manifest.
+109 http fetch GET 200 https://registry.npmjs.org/@prisma/engines/-/engines-5.22.0.tgz 172ms (cache miss)
+110 http fetch GET 200 https://registry.npmjs.org/@prisma/engines-version/-/engines-version-5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2.tgz 203ms (cache miss)
+111 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 333ms
+112 silly audit report {}
+113 http fetch GET 200 https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-5.22.0.tgz 282ms (cache miss)
+114 http fetch GET 200 https://registry.npmjs.org/@prisma/debug/-/debug-5.22.0.tgz 327ms (cache miss)
+115 http fetch GET 200 https://registry.npmjs.org/@prisma/get-platform/-/get-platform-5.22.0.tgz 460ms (cache miss)
+116 http fetch GET 200 https://registry.npmjs.org/prisma/-/prisma-5.22.0.tgz 632ms (cache miss)
+117 http fetch GET 200 https://registry.npmjs.org/@prisma/client/-/client-5.22.0.tgz 932ms (cache miss)
+118 info run prisma@5.22.0 preinstall node_modules/prisma node scripts/preinstall-entry.js
+119 info run prisma@5.22.0 preinstall { code: 0, signal: null }
+120 info run @prisma/client@5.22.0 postinstall node_modules/@prisma/client node scripts/postinstall.js
+121 info run @prisma/engines@5.22.0 postinstall node_modules/@prisma/engines node scripts/postinstall.js
+122 info run @prisma/engines@5.22.0 postinstall { code: 0, signal: null }
+123 info run @prisma/client@5.22.0 postinstall { code: 0, signal: null }
+124 silly ADD node_modules/fsevents
+125 silly ADD
+126 silly ADD
+127 silly ADD
+128 silly ADD
+129 silly ADD
+130 silly CHANGE node_modules/@prisma/get-platform
+131 silly REMOVE node_modules/@standard-schema/spec
+132 silly CHANGE node_modules/@prisma/engines-version
+133 silly CHANGE node_modules/@prisma/fetch-engine
+134 silly REMOVE node_modules/@prisma/config
+135 silly CHANGE node_modules/@prisma/engines
+136 silly REMOVE node_modules/@prisma/client-runtime-utils
+137 silly CHANGE node_modules/@prisma/debug
+138 silly CHANGE node_modules/@prisma/client
+139 silly REMOVE node_modules/tinyexec
+140 silly REMOVE node_modules/pure-rand
+141 silly REMOVE node_modules/rc9
+142 silly REMOVE node_modules/pkg-types
+143 silly CHANGE node_modules/prisma
+144 silly REMOVE node_modules/perfect-debounce
+145 silly REMOVE node_modules/pathe
+146 silly REMOVE node_modules/ohash
+147 silly REMOVE node_modules/nypm
+148 silly REMOVE node_modules/nypm/node_modules/citty
+149 silly REMOVE node_modules/node-fetch-native
+150 silly REMOVE node_modules/jiti
+151 silly REMOVE node_modules/giget
+152 silly REMOVE node_modules/effect
+153 silly REMOVE node_modules/exsolve
+154 silly REMOVE node_modules/fast-check
+155 silly REMOVE node_modules/empathic
+156 silly REMOVE node_modules/destr
+157 silly REMOVE node_modules/defu
+158 silly REMOVE node_modules/deepmerge-ts
+159 silly REMOVE node_modules/consola
+160 silly REMOVE node_modules/confbox
+161 silly REMOVE node_modules/citty
+162 silly REMOVE node_modules/c12
+163 silly REMOVE node_modules/c12/node_modules/chokidar
+164 silly REMOVE node_modules/c12/node_modules/readdirp
+165 verbose cwd /Applications/Shadow Operator/prospecting-api
+166 verbose os Darwin 24.1.0
+167 verbose node v22.14.0
+168 verbose npm  v10.9.2
+169 verbose exit 0
+170 info ok

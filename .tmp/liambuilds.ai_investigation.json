@@ -1,0 +1,119 @@
+{
+  "username": "liambuilds.ai",
+  "content_analysis": {
+    "top_posts_summary": "The top posts focus on AI applications for business, startup building, and automations, often comparing free and paid tools, explaining how to upgrade workflows, and building a demand-first AI methodology. There's also a post on using AI to audit itself.",
+    "recent_posts_summary": "The five most recent posts cover: making AI use 'invisible', how to improve your AI startup foundation by focusing on building demand first, keeping on building in a coding environment, the demand-first AI method, and the English-speaking content bubble.",
+    "content_types": [
+      "educational",
+      "promotional",
+      "informative",
+      "tech"
+    ],
+    "secret_framework": "Liam's unique methodology seems to revolve around a 'Demand-First AI' approach, prioritizing building something people want before adding the AI component. He also provides insight on using AI to audit itself, scaling content with AI subtitles, and focuses on real stack building, either free or premium."
+  },
+  "audience_insights": {
+    "pain_points": [
+      "Struggling to build AI startups that people want.",
+      "Not knowing how to integrate AI effectively into workflows.",
+      "Feeling overwhelmed by the available AI tools and automations."
+    ],
+    "product_opportunities": {
+      "video_course": {
+        "title": "Demand-First AI: Building Products People Actually Want",
+        "description": "This course will teach you how to validate your AI startup idea, build a minimum viable product, and integrate AI to solve real user needs, not just for the sake of using AI.",
+        "price_range": "$197-$397",
+        "creation_time": "2 weeks",
+        "fit_score": 9,
+        "reasoning": "This fits perfectly with his core message and would provide a comprehensive solution to a common problem his audience faces. The course title is in their language."
+      },
+      "community_membership": {
+        "title": "The AI Builders Collective",
+        "description": "A community for AI startup founders and builders to share ideas, get feedback, and collaborate on projects. Includes access to exclusive content, live Q&A sessions, and a private forum.",
+        "price_range": "$97-$197/month",
+        "creation_time": "3 weeks",
+        "fit_score": 8,
+        "reasoning": "A community would allow for deeper engagement and collaboration, addressing the audience's need for support and connection. It complements his educational content."
+      },
+      "coaching_consulting": {
+        "title": "AI Startup Strategy Consultation",
+        "description": "One-on-one coaching to help you develop a demand-first AI startup strategy, identify key metrics, and optimize your product for growth.",
+        "price_range": "$1,497-$3,997",
+        "creation_time": "1 week",
+        "fit_score": 7,
+        "reasoning": "Provides a high-touch, personalized solution for those who want expert guidance. Requires a more significant time investment from the creator, but could be highly profitable."
+      },
+      "best_opportunity": "The video course, 'Demand-First AI: Building Products People Actually Want,' is the best fit because it directly addresses a clear pain point, aligns with his core message, and can be scaled more easily than coaching."
+    },
+    "comment_analysis": {
+      "questions_asked": [
+        "How to effectively use prompts?",
+        "What are the best free/paid AI tools?",
+        "How to build an AI startup people want?"
+      ],
+      "problems_mentioned": [
+        "AI startups failing because they're not demand-driven",
+        "Overwhelm from the sheer number of AI tools",
+        "Difficulty translating ideas into reality"
+      ],
+      "praise_given": [
+        "Helpful",
+        "Awesome content",
+        "Very informative"
+      ]
+    },
+    "tribe_language": [
+      "AI",
+      "Automation",
+      "Workflows",
+      "Tools",
+      "Stacks",
+      "Prompts",
+      "Demand-First",
+      "Audit"
+    ]
+  },
+  "language_style": {
+    "tone": "Authoritative, Educational",
+    "style": "Direct, Informative, Explanatory",
+    "key_phrases": [
+      "Build Demand First",
+      "Comment 'Prompt'",
+      "Keep building"
+    ],
+    "voice_characteristics": "Clear, concise, and confident. Explains complex topics in a digestible way."
+  },
+  "profile_optimization": {
+    "bio_analysis": {
+      "promise": "Turning ideas into reality with AI, Tech, and Startups.",
+      "target_audience": "Developers, AI enthusiasts, Startup founders",
+      "cta_present": true,
+      "optimization_score": 8
+    },
+    "highlights_analysis": {
+      "categories": [],
+      "key_topics": [],
+      "completeness": "Missing Highlights. Needs to include content on building, AI and how his content solves common issues"
+    },
+    "bio_link_analysis": {
+      "destination": "liambuilds.ai",
+      "is_optimized": false,
+      "recommendation": "The link should go to a landing page with a clear call to action, such as joining an email list or accessing a free resource, preferably with lead magnets in multiple audience 'buckets' to maximize signup efficiency."
+    }
+  },
+  "overall_insights": {
+    "creator_summary": "Liam is an AI-focused developer who helps builders and startup founders turn their ideas into reality by leveraging AI, Tech, and automations. He advocates for a 'Demand-First AI' approach and provides actionable insights and strategies.",
+    "strengths": [
+      "Clear communication",
+      "Actionable advice",
+      "Focus on practical applications of AI"
+    ],
+    "opportunities": [
+      "Leverage highlights to categorize content for easier consumption",
+      "Create lead magnets to capture email subscribers",
+      "Expand into longer-form content like YouTube or a podcast to build deeper connections"
+    ],
+    "outreach_angle": "Partner on a workshop or webinar about 'Demand-First AI' to reach a wider audience of startup founders and developers."
+  },
+  "investigated_at": "2026-02-02T23:09:42.019976",
+  "profile_url": "https://www.instagram.com/liambuilds.ai/"
+}

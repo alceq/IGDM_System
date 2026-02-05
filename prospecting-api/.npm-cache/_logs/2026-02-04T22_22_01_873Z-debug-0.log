@@ -1,0 +1,671 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Applications/Shadow Operator/prospecting-api/.npmrc
+5 silly config load:file:/Users/angellalcequiez/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install playwright playwright-extra puppeteer-extra-plugin-stealth
+8 verbose argv "install" "--cache" "./.npm-cache" "playwright" "playwright-extra" "puppeteer-extra-plugin-stealth"
+9 verbose logfile logs-max:10 dir:/Applications/Shadow Operator/prospecting-api/.npm-cache/_logs/2026-02-04T22_22_01_873Z-
+10 verbose logfile /Applications/Shadow Operator/prospecting-api/.npm-cache/_logs/2026-02-04T22_22_01_873Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest playwright@*
+15 silly packumentCache full:https://registry.npmjs.org/playwright cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/playwright 678ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/playwright set size:undefined disposed:false
+18 silly fetch manifest playwright-extra@*
+19 silly packumentCache full:https://registry.npmjs.org/playwright-extra cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/playwright-extra 174ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/playwright-extra set size:undefined disposed:false
+22 silly fetch manifest playwright-core@*
+23 silly packumentCache full:https://registry.npmjs.org/playwright-core cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/playwright-core 392ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/playwright-core set size:undefined disposed:false
+26 silly fetch manifest puppeteer-extra-plugin-stealth@*
+27 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin-stealth cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin-stealth 51ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin-stealth set size:undefined disposed:false
+30 silly fetch manifest puppeteer-extra@*
+31 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra 61ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra set size:undefined disposed:false
+34 silly fetch manifest @types/puppeteer@*
+35 silly packumentCache full:https://registry.npmjs.org/@types%2fpuppeteer cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@types%2fpuppeteer 97ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@types%2fpuppeteer set size:undefined disposed:false
+38 silly fetch manifest puppeteer@*
+39 silly packumentCache full:https://registry.npmjs.org/puppeteer cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/puppeteer 163ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/puppeteer set size:undefined disposed:false
+42 silly fetch manifest puppeteer-core@*
+43 silly packumentCache full:https://registry.npmjs.org/puppeteer-core cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/puppeteer-core 70ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/puppeteer-core set size:undefined disposed:false
+46 silly placeDep ROOT playwright@1.58.1 OK for: prospecting-api@1.0.0 want: *
+47 silly placeDep ROOT playwright-extra@4.3.6 OK for: prospecting-api@1.0.0 want: *
+48 silly placeDep ROOT puppeteer-extra-plugin-stealth@2.11.2 OK for: prospecting-api@1.0.0 want: *
+49 silly fetch manifest playwright-core@1.58.1
+50 silly packumentCache full:https://registry.npmjs.org/playwright-core cache-miss
+51 silly fetch manifest fsevents@2.3.2
+52 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+53 silly fetch manifest debug@^4.3.4
+54 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+55 silly fetch manifest debug@^4.1.1
+56 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+57 silly fetch manifest puppeteer-extra-plugin@^3.2.3
+58 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin cache-miss
+59 silly fetch manifest puppeteer-extra-plugin-user-preferences@^2.4.1
+60 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin-user-preferences cache-miss
+61 http cache https://registry.npmjs.org/playwright-core 29ms (cache hit)
+62 silly packumentCache full:https://registry.npmjs.org/playwright-core set size:17502304 disposed:false
+63 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin-user-preferences 108ms (cache miss)
+64 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin-user-preferences set size:undefined disposed:false
+65 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin 239ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin set size:undefined disposed:false
+67 http fetch GET 200 https://registry.npmjs.org/debug 243ms (cache revalidated)
+68 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+69 http fetch GET 200 https://registry.npmjs.org/debug 246ms (cache revalidated)
+70 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+71 silly packumentCache full:https://registry.npmjs.org/debug dispose
+72 http fetch GET 200 https://registry.npmjs.org/fsevents 258ms (cache revalidated)
+73 silly packumentCache full:https://registry.npmjs.org/fsevents set size:182472 disposed:false
+74 silly placeDep node_modules/playwright fsevents@2.3.2 OK for: playwright@1.58.1 want: 2.3.2
+75 silly placeDep ROOT playwright-core@1.58.1 OK for: playwright@1.58.1 want: 1.58.1
+76 silly placeDep node_modules/playwright-extra debug@4.4.3 OK for: playwright-extra@4.3.6 want: ^4.3.4
+77 silly fetch manifest ms@^2.1.3
+78 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/ms 48ms (cache revalidated)
+80 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+81 silly placeDep node_modules/puppeteer-extra-plugin-stealth debug@4.4.3 OK for: puppeteer-extra-plugin-stealth@2.11.2 want: ^4.1.1
+82 silly placeDep ROOT puppeteer-extra-plugin@3.2.3 OK for: puppeteer-extra-plugin-stealth@2.11.2 want: ^3.2.3
+83 silly placeDep ROOT puppeteer-extra-plugin-user-preferences@2.4.1 OK for: puppeteer-extra-plugin-stealth@2.11.2 want: ^2.4.1
+84 silly fetch manifest @types/debug@^4.1.0
+85 silly packumentCache full:https://registry.npmjs.org/@types%2fdebug cache-miss
+86 silly fetch manifest merge-deep@^3.0.1
+87 silly packumentCache full:https://registry.npmjs.org/merge-deep cache-miss
+88 silly fetch manifest deepmerge@^4.2.2
+89 silly packumentCache full:https://registry.npmjs.org/deepmerge cache-miss
+90 silly fetch manifest puppeteer-extra-plugin-user-data-dir@^2.4.1
+91 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin-user-data-dir cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/merge-deep 77ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/merge-deep set size:undefined disposed:false
+94 http fetch GET 200 https://registry.npmjs.org/@types%2fdebug 80ms (cache miss)
+95 silly packumentCache full:https://registry.npmjs.org/@types%2fdebug set size:undefined disposed:false
+96 http fetch GET 200 https://registry.npmjs.org/deepmerge 84ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/deepmerge set size:undefined disposed:false
+98 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin-user-data-dir 160ms (cache miss)
+99 silly packumentCache full:https://registry.npmjs.org/puppeteer-extra-plugin-user-data-dir set size:undefined disposed:false
+100 silly placeDep ROOT @types/debug@4.1.12 OK for: puppeteer-extra-plugin@3.2.3 want: ^4.1.0
+101 silly placeDep node_modules/puppeteer-extra-plugin debug@4.4.3 OK for: puppeteer-extra-plugin@3.2.3 want: ^4.1.1
+102 silly placeDep ROOT merge-deep@3.0.3 OK for: puppeteer-extra-plugin@3.2.3 want: ^3.0.1
+103 silly fetch manifest arr-union@^3.1.0
+104 silly packumentCache full:https://registry.npmjs.org/arr-union cache-miss
+105 silly fetch manifest clone-deep@^0.2.4
+106 silly packumentCache full:https://registry.npmjs.org/clone-deep cache-miss
+107 silly fetch manifest kind-of@^3.0.2
+108 silly packumentCache full:https://registry.npmjs.org/kind-of cache-miss
+109 http fetch GET 200 https://registry.npmjs.org/clone-deep 56ms (cache miss)
+110 silly packumentCache full:https://registry.npmjs.org/clone-deep set size:undefined disposed:false
+111 http fetch GET 200 https://registry.npmjs.org/arr-union 61ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/arr-union set size:undefined disposed:false
+113 http fetch GET 200 https://registry.npmjs.org/kind-of 99ms (cache miss)
+114 silly packumentCache full:https://registry.npmjs.org/kind-of set size:undefined disposed:false
+115 silly placeDep ROOT arr-union@3.1.0 OK for: merge-deep@3.0.3 want: ^3.1.0
+116 silly placeDep ROOT clone-deep@0.2.4 OK for: merge-deep@3.0.3 want: ^0.2.4
+117 silly placeDep ROOT kind-of@3.2.2 OK for: merge-deep@3.0.3 want: ^3.0.2
+118 silly fetch manifest for-own@^0.1.3
+119 silly packumentCache full:https://registry.npmjs.org/for-own cache-miss
+120 silly fetch manifest is-plain-object@^2.0.1
+121 silly packumentCache full:https://registry.npmjs.org/is-plain-object cache-miss
+122 silly fetch manifest lazy-cache@^1.0.3
+123 silly packumentCache full:https://registry.npmjs.org/lazy-cache cache-miss
+124 silly fetch manifest shallow-clone@^0.1.2
+125 silly packumentCache full:https://registry.npmjs.org/shallow-clone cache-miss
+126 silly fetch manifest is-buffer@^1.1.5
+127 silly packumentCache full:https://registry.npmjs.org/is-buffer cache-miss
+128 http fetch GET 200 https://registry.npmjs.org/shallow-clone 176ms (cache miss)
+129 silly packumentCache full:https://registry.npmjs.org/shallow-clone set size:undefined disposed:false
+130 http fetch GET 200 https://registry.npmjs.org/is-plain-object 217ms (cache miss)
+131 silly packumentCache full:https://registry.npmjs.org/is-plain-object set size:undefined disposed:false
+132 http fetch GET 200 https://registry.npmjs.org/lazy-cache 185ms (cache miss)
+133 silly packumentCache full:https://registry.npmjs.org/lazy-cache set size:undefined disposed:false
+134 http fetch GET 200 https://registry.npmjs.org/for-own 220ms (cache miss)
+135 silly packumentCache full:https://registry.npmjs.org/for-own set size:undefined disposed:false
+136 http fetch GET 200 https://registry.npmjs.org/is-buffer 178ms (cache miss)
+137 silly packumentCache full:https://registry.npmjs.org/is-buffer set size:undefined disposed:false
+138 silly placeDep ROOT for-own@0.1.5 OK for: clone-deep@0.2.4 want: ^0.1.3
+139 silly placeDep ROOT is-plain-object@2.0.4 OK for: clone-deep@0.2.4 want: ^2.0.1
+140 silly placeDep ROOT lazy-cache@1.0.4 OK for: clone-deep@0.2.4 want: ^1.0.3
+141 silly placeDep ROOT shallow-clone@0.1.2 OK for: clone-deep@0.2.4 want: ^0.1.2
+142 silly fetch manifest for-in@^1.0.1
+143 silly packumentCache full:https://registry.npmjs.org/for-in cache-miss
+144 silly fetch manifest isobject@^3.0.1
+145 silly packumentCache full:https://registry.npmjs.org/isobject cache-miss
+146 silly fetch manifest is-extendable@^0.1.1
+147 silly packumentCache full:https://registry.npmjs.org/is-extendable cache-miss
+148 silly fetch manifest kind-of@^2.0.1
+149 silly packumentCache full:https://registry.npmjs.org/kind-of cache-miss
+150 silly fetch manifest lazy-cache@^0.2.3
+151 silly packumentCache full:https://registry.npmjs.org/lazy-cache cache-miss
+152 silly fetch manifest mixin-object@^2.0.1
+153 silly packumentCache full:https://registry.npmjs.org/mixin-object cache-miss
+154 http cache https://registry.npmjs.org/lazy-cache 30ms (cache hit)
+155 silly packumentCache full:https://registry.npmjs.org/lazy-cache set size:36202 disposed:false
+156 http cache https://registry.npmjs.org/kind-of 33ms (cache hit)
+157 silly packumentCache full:https://registry.npmjs.org/kind-of set size:70901 disposed:false
+158 http fetch GET 200 https://registry.npmjs.org/isobject 106ms (cache miss)
+159 silly packumentCache full:https://registry.npmjs.org/isobject set size:undefined disposed:false
+160 http fetch GET 200 https://registry.npmjs.org/mixin-object 105ms (cache miss)
+161 silly packumentCache full:https://registry.npmjs.org/mixin-object set size:undefined disposed:false
+162 http fetch GET 200 https://registry.npmjs.org/for-in 109ms (cache miss)
+163 silly packumentCache full:https://registry.npmjs.org/for-in set size:undefined disposed:false
+164 http fetch GET 200 https://registry.npmjs.org/is-extendable 110ms (cache miss)
+165 silly packumentCache full:https://registry.npmjs.org/is-extendable set size:undefined disposed:false
+166 silly placeDep ROOT for-in@1.0.2 OK for: for-own@0.1.5 want: ^1.0.1
+167 silly placeDep ROOT isobject@3.0.1 OK for: is-plain-object@2.0.4 want: ^3.0.1
+168 silly placeDep ROOT is-buffer@1.1.6 OK for: kind-of@3.2.2 want: ^1.1.5
+169 silly placeDep node_modules/puppeteer-extra-plugin-user-preferences debug@4.4.3 OK for: puppeteer-extra-plugin-user-preferences@2.4.1 want: ^4.1.1
+170 silly placeDep ROOT deepmerge@4.3.1 OK for: puppeteer-extra-plugin-user-preferences@2.4.1 want: ^4.2.2
+171 silly placeDep ROOT puppeteer-extra-plugin-user-data-dir@2.4.1 OK for: puppeteer-extra-plugin-user-preferences@2.4.1 want: ^2.4.1
+172 silly fetch manifest fs-extra@^10.0.0
+173 silly packumentCache full:https://registry.npmjs.org/fs-extra cache-miss
+174 silly fetch manifest rimraf@^3.0.2
+175 silly packumentCache full:https://registry.npmjs.org/rimraf cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/fs-extra 89ms (cache miss)
+177 silly packumentCache full:https://registry.npmjs.org/fs-extra set size:undefined disposed:false
+178 http fetch GET 200 https://registry.npmjs.org/rimraf 93ms (cache miss)
+179 silly packumentCache full:https://registry.npmjs.org/rimraf set size:undefined disposed:false
+180 silly placeDep node_modules/puppeteer-extra-plugin-user-data-dir debug@4.4.3 OK for: puppeteer-extra-plugin-user-data-dir@2.4.1 want: ^4.1.1
+181 silly placeDep ROOT fs-extra@10.1.0 OK for: puppeteer-extra-plugin-user-data-dir@2.4.1 want: ^10.0.0
+182 silly placeDep ROOT rimraf@3.0.2 OK for: puppeteer-extra-plugin-user-data-dir@2.4.1 want: ^3.0.2
+183 silly fetch manifest jsonfile@^6.0.1
+184 silly packumentCache full:https://registry.npmjs.org/jsonfile cache-miss
+185 silly fetch manifest graceful-fs@^4.2.0
+186 silly packumentCache full:https://registry.npmjs.org/graceful-fs cache-miss
+187 silly fetch manifest universalify@^2.0.0
+188 silly packumentCache full:https://registry.npmjs.org/universalify cache-miss
+189 silly fetch manifest glob@^7.1.3
+190 silly packumentCache full:https://registry.npmjs.org/glob cache-miss
+191 http fetch GET 200 https://registry.npmjs.org/jsonfile 80ms (cache miss)
+192 silly packumentCache full:https://registry.npmjs.org/jsonfile set size:undefined disposed:false
+193 http fetch GET 200 https://registry.npmjs.org/graceful-fs 142ms (cache revalidated)
+194 silly packumentCache full:https://registry.npmjs.org/graceful-fs set size:124285 disposed:false
+195 http fetch GET 200 https://registry.npmjs.org/universalify 167ms (cache miss)
+196 silly packumentCache full:https://registry.npmjs.org/universalify set size:undefined disposed:false
+197 http fetch GET 200 https://registry.npmjs.org/glob 236ms (cache miss)
+198 silly packumentCache full:https://registry.npmjs.org/glob set size:undefined disposed:false
+199 silly placeDep ROOT graceful-fs@4.2.11 OK for: fs-extra@10.1.0 want: ^4.2.0
+200 silly placeDep ROOT jsonfile@6.2.0 OK for: fs-extra@10.1.0 want: ^6.0.1
+201 silly placeDep ROOT universalify@2.0.1 OK for: fs-extra@10.1.0 want: ^2.0.0
+202 silly placeDep ROOT glob@7.2.3 OK for: rimraf@3.0.2 want: ^7.1.3
+203 silly fetch manifest once@^1.3.0
+204 silly packumentCache full:https://registry.npmjs.org/once cache-miss
+205 silly fetch manifest inflight@^1.0.4
+206 silly packumentCache full:https://registry.npmjs.org/inflight cache-miss
+207 silly fetch manifest fs.realpath@^1.0.0
+208 silly packumentCache full:https://registry.npmjs.org/fs.realpath cache-miss
+209 silly fetch manifest path-is-absolute@^1.0.0
+210 silly packumentCache full:https://registry.npmjs.org/path-is-absolute cache-miss
+211 http fetch GET 200 https://registry.npmjs.org/path-is-absolute 55ms (cache miss)
+212 silly packumentCache full:https://registry.npmjs.org/path-is-absolute set size:undefined disposed:false
+213 http fetch GET 200 https://registry.npmjs.org/once 58ms (cache revalidated)
+214 silly packumentCache full:https://registry.npmjs.org/once set size:11768 disposed:false
+215 http fetch GET 200 https://registry.npmjs.org/inflight 61ms (cache miss)
+216 silly packumentCache full:https://registry.npmjs.org/inflight set size:undefined disposed:false
+217 http fetch GET 200 https://registry.npmjs.org/fs.realpath 63ms (cache miss)
+218 silly packumentCache full:https://registry.npmjs.org/fs.realpath set size:undefined disposed:false
+219 silly placeDep ROOT fs.realpath@1.0.0 OK for: glob@7.2.3 want: ^1.0.0
+220 silly placeDep ROOT inflight@1.0.6 OK for: glob@7.2.3 want: ^1.0.4
+221 silly placeDep ROOT once@1.4.0 OK for: glob@7.2.3 want: ^1.3.0
+222 silly placeDep ROOT path-is-absolute@1.0.1 OK for: glob@7.2.3 want: ^1.0.0
+223 silly fetch manifest wrappy@1
+224 silly packumentCache full:https://registry.npmjs.org/wrappy cache-miss
+225 silly fetch manifest wrappy@1
+226 silly packumentCache full:https://registry.npmjs.org/wrappy cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/wrappy 62ms (cache revalidated)
+228 silly packumentCache full:https://registry.npmjs.org/wrappy set size:7682 disposed:false
+229 http fetch GET 200 https://registry.npmjs.org/wrappy 63ms (cache revalidated)
+230 silly packumentCache full:https://registry.npmjs.org/wrappy set size:7682 disposed:false
+231 silly packumentCache full:https://registry.npmjs.org/wrappy dispose
+232 silly placeDep ROOT wrappy@1.0.2 OK for: inflight@1.0.6 want: 1
+233 silly placeDep ROOT is-extendable@0.1.1 OK for: shallow-clone@0.1.2 want: ^0.1.1
+234 silly placeDep node_modules/shallow-clone kind-of@2.0.1 OK for: shallow-clone@0.1.2 want: ^2.0.1
+235 silly placeDep node_modules/shallow-clone lazy-cache@0.2.7 OK for: shallow-clone@0.1.2 want: ^0.2.3
+236 silly placeDep ROOT mixin-object@2.0.1 OK for: shallow-clone@0.1.2 want: ^2.0.1
+237 silly fetch manifest for-in@^0.1.3
+238 silly packumentCache full:https://registry.npmjs.org/for-in cache-miss
+239 http cache https://registry.npmjs.org/for-in 2ms (cache hit)
+240 silly packumentCache full:https://registry.npmjs.org/for-in set size:27557 disposed:false
+241 silly placeDep node_modules/mixin-object for-in@0.1.8 OK for: mixin-object@2.0.1 want: ^0.1.3
+242 silly placeDep node_modules/playwright-extra ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+243 silly placeDep node_modules/puppeteer-extra-plugin-stealth ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+244 silly placeDep node_modules/puppeteer-extra-plugin-user-data-dir ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+245 silly placeDep node_modules/puppeteer-extra-plugin-user-preferences ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+246 silly placeDep node_modules/puppeteer-extra-plugin ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+247 silly reify moves {}
+248 silly audit bulk request {
+248 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+248 silly audit   '@ioredis/commands': [ '1.5.0' ],
+248 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+248 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+248 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+248 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-arm64': [ '3.0.3' ],
+248 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-x64': [ '3.0.3' ],
+248 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm': [ '3.0.3' ],
+248 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm64': [ '3.0.3' ],
+248 silly audit   '@msgpackr-extract/msgpackr-extract-linux-x64': [ '3.0.3' ],
+248 silly audit   '@msgpackr-extract/msgpackr-extract-win32-x64': [ '3.0.3' ],
+248 silly audit   '@prisma/client': [ '5.22.0' ],
+248 silly audit   '@prisma/debug': [ '5.22.0' ],
+248 silly audit   '@prisma/engines': [ '5.22.0' ],
+248 silly audit   '@prisma/engines-version': [ '5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2' ],
+248 silly audit   '@prisma/fetch-engine': [ '5.22.0' ],
+248 silly audit   '@prisma/get-platform': [ '5.22.0' ],
+248 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+248 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+248 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+248 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+248 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+248 silly audit   '@types/body-parser': [ '1.19.6' ],
+248 silly audit   '@types/connect': [ '3.4.38' ],
+248 silly audit   '@types/cors': [ '2.8.19' ],
+248 silly audit   '@types/express': [ '4.17.25' ],
+248 silly audit   '@types/express-serve-static-core': [ '4.19.8' ],
+248 silly audit   '@types/http-errors': [ '2.0.5' ],
+248 silly audit   '@types/jsonwebtoken': [ '9.0.10' ],
+248 silly audit   '@types/mime': [ '1.3.5' ],
+248 silly audit   '@types/morgan': [ '1.9.10' ],
+248 silly audit   '@types/ms': [ '2.1.0' ],
+248 silly audit   '@types/node': [ '20.19.31' ],
+248 silly audit   '@types/qs': [ '6.14.0' ],
+248 silly audit   '@types/range-parser': [ '1.2.7' ],
+248 silly audit   '@types/send': [ '1.2.1', '0.17.6' ],
+248 silly audit   '@types/serve-static': [ '1.15.10' ],
+248 silly audit   '@types/uuid': [ '9.0.8' ],
+248 silly audit   accepts: [ '1.3.8' ],
+248 silly audit   acorn: [ '8.15.0' ],
+248 silly audit   'acorn-walk': [ '8.3.4' ],
+248 silly audit   anymatch: [ '3.1.3' ],
+248 silly audit   arg: [ '4.1.3' ],
+248 silly audit   'array-flatten': [ '1.1.1' ],
+248 silly audit   'balanced-match': [ '1.0.2' ],
+248 silly audit   'basic-auth': [ '2.0.1' ],
+248 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+248 silly audit   bcryptjs: [ '2.4.3' ],
+248 silly audit   'binary-extensions': [ '2.3.0' ],
+248 silly audit   'body-parser': [ '1.20.4' ],
+248 silly audit   'brace-expansion': [ '1.1.12' ],
+248 silly audit   braces: [ '3.0.3' ],
+248 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+248 silly audit   bullmq: [ '5.67.2' ],
+248 silly audit   uuid: [ '11.1.0', '9.0.1' ],
+248 silly audit   bytes: [ '3.1.2' ],
+248 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+248 silly audit   'call-bound': [ '1.0.4' ],
+248 silly audit   chokidar: [ '3.6.0' ],
+248 silly audit   'cluster-key-slot': [ '1.1.2' ],
+248 silly audit   'concat-map': [ '0.0.1' ],
+248 silly audit   'content-disposition': [ '0.5.4' ],
+248 silly audit   'content-type': [ '1.0.5' ],
+248 silly audit   cookie: [ '0.7.2' ],
+248 silly audit   'cookie-signature': [ '1.0.7' ],
+248 silly audit   cors: [ '2.8.6' ],
+248 silly audit   'create-require': [ '1.1.1' ],
+248 silly audit   'cron-parser': [ '4.9.0' ],
+248 silly audit   debug: [ '2.6.9', '4.4.3' ],
+248 silly audit   denque: [ '2.1.0' ],
+248 silly audit   depd: [ '2.0.0' ],
+248 silly audit   destroy: [ '1.2.0' ],
+248 silly audit   'detect-libc': [ '2.1.2' ],
+248 silly audit   diff: [ '4.0.4' ],
+248 silly audit   dotenv: [ '16.6.1' ],
+248 silly audit   'dunder-proto': [ '1.0.1' ],
+248 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+248 silly audit   'ee-first': [ '1.1.1' ],
+248 silly audit   encodeurl: [ '2.0.0' ],
+248 silly audit   'es-define-property': [ '1.0.1' ],
+248 silly audit   'es-errors': [ '1.3.0' ],
+248 silly audit   'es-object-atoms': [ '1.1.1' ],
+248 silly audit   'escape-html': [ '1.0.3' ],
+248 silly audit   etag: [ '1.8.1' ],
+248 silly audit   express: [ '4.22.1' ],
+248 silly audit   'fill-range': [ '7.1.1' ],
+248 silly audit   finalhandler: [ '1.3.2' ],
+248 silly audit   forwarded: [ '0.2.0' ],
+248 silly audit   fresh: [ '0.5.2' ],
+248 silly audit   fsevents: [ '2.3.3', '2.3.2' ],
+248 silly audit   'function-bind': [ '1.1.2' ],
+248 silly audit   'get-intrinsic': [ '1.3.0' ],
+248 silly audit   'get-proto': [ '1.0.1' ],
+248 silly audit   'glob-parent': [ '5.1.2' ],
+248 silly audit   gopd: [ '1.2.0' ],
+248 silly audit   'has-flag': [ '3.0.0' ],
+248 silly audit   'has-symbols': [ '1.1.0' ],
+248 silly audit   hasown: [ '2.0.2' ],
+248 silly audit   helmet: [ '7.2.0' ],
+248 silly audit   'http-errors': [ '2.0.1' ],
+248 silly audit   'iconv-lite': [ '0.4.24' ],
+248 silly audit   'ignore-by-default': [ '1.0.1' ],
+248 silly audit   inherits: [ '2.0.4' ],
+248 silly audit   ioredis: [ '5.9.2' ],
+248 silly audit   ms: [ '2.1.3', '2.0.0' ],
+248 silly audit   'ipaddr.js': [ '1.9.1' ],
+248 silly audit   'is-binary-path': [ '2.1.0' ],
+248 silly audit   'is-extglob': [ '2.1.1' ],
+248 silly audit   'is-glob': [ '4.0.3' ],
+248 silly audit   'is-number': [ '7.0.0' ],
+248 silly audit   jsonwebtoken: [ '9.0.3' ],
+248 silly audit   jwa: [ '2.0.1' ],
+248 silly audit   jws: [ '4.0.1' ],
+248 silly audit   'lodash.defaults': [ '4.2.0' ],
+248 silly audit   'lodash.includes': [ '4.3.0' ],
+248 silly audit   'lodash.isarguments': [ '3.1.0' ],
+248 silly audit   'lodash.isboolean': [ '3.0.3' ],
+248 silly audit   'lodash.isinteger': [ '4.0.4' ],
+248 silly audit   'lodash.isnumber': [ '3.0.3' ],
+248 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+248 silly audit   'lodash.isstring': [ '4.0.1' ],
+248 silly audit   'lodash.once': [ '4.1.1' ],
+248 silly audit   luxon: [ '3.7.2' ],
+248 silly audit   'make-error': [ '1.3.6' ],
+248 silly audit   'math-intrinsics': [ '1.1.0' ],
+248 silly audit   'media-typer': [ '0.3.0' ],
+248 silly audit   'merge-descriptors': [ '1.0.3' ],
+248 silly audit   methods: [ '1.1.2' ],
+248 silly audit   mime: [ '1.6.0' ],
+248 silly audit   'mime-db': [ '1.52.0' ],
+248 silly audit   'mime-types': [ '2.1.35' ],
+248 silly audit   minimatch: [ '3.1.2' ],
+248 silly audit   morgan: [ '1.10.1' ],
+248 silly audit   'on-finished': [ '2.3.0', '2.4.1' ],
+248 silly audit   msgpackr: [ '1.11.5' ],
+248 silly audit   'msgpackr-extract': [ '3.0.3' ],
+248 silly audit   negotiator: [ '0.6.3' ],
+248 silly audit   'node-abort-controller': [ '3.1.1' ],
+248 silly audit   'node-gyp-build-optional-packages': [ '5.2.2' ],
+248 silly audit   nodemon: [ '3.1.11' ],
+248 silly audit   'normalize-path': [ '3.0.0' ],
+248 silly audit   'object-assign': [ '4.1.1' ],
+248 silly audit   'object-inspect': [ '1.13.4' ],
+248 silly audit   'on-headers': [ '1.1.0' ],
+248 silly audit   parseurl: [ '1.3.3' ],
+248 silly audit   'path-to-regexp': [ '0.1.12' ],
+248 silly audit   picomatch: [ '2.3.1' ],
+248 silly audit   prisma: [ '5.22.0' ],
+248 silly audit   'proxy-addr': [ '2.0.7' ],
+248 silly audit   'pstree.remy': [ '1.1.8' ],
+248 silly audit   qs: [ '6.14.1' ],
+248 silly audit   'range-parser': [ '1.2.1' ],
+248 silly audit   'raw-body': [ '2.5.3' ],
+248 silly audit   readdirp: [ '3.6.0' ],
+248 silly audit   'redis-errors': [ '1.2.0' ],
+248 silly audit   'redis-parser': [ '3.0.0' ],
+248 silly audit   'safer-buffer': [ '2.1.2' ],
+248 silly audit   semver: [ '7.7.3' ],
+248 silly audit   send: [ '0.19.2' ],
+248 silly audit   'serve-static': [ '1.16.3' ],
+248 silly audit   setprototypeof: [ '1.2.0' ],
+248 silly audit   'side-channel': [ '1.1.0' ],
+248 silly audit   'side-channel-list': [ '1.0.0' ],
+248 silly audit   'side-channel-map': [ '1.0.1' ],
+248 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+248 silly audit   'simple-update-notifier': [ '2.0.0' ],
+248 silly audit   'standard-as-callback': [ '2.1.0' ],
+248 silly audit   statuses: [ '2.0.2' ],
+248 silly audit   'supports-color': [ '5.5.0' ],
+248 silly audit   'to-regex-range': [ '5.0.1' ],
+248 silly audit   toidentifier: [ '1.0.1' ],
+248 silly audit   touch: [ '3.1.1' ],
+248 silly audit   'ts-node': [ '10.9.2' ],
+248 silly audit   tslib: [ '2.8.1' ],
+248 silly audit   'type-is': [ '1.6.18' ],
+248 silly audit   typescript: [ '5.9.3' ],
+248 silly audit   undefsafe: [ '2.0.5' ],
+248 silly audit   'undici-types': [ '6.21.0' ],
+248 silly audit   unpipe: [ '1.0.0' ],
+248 silly audit   'utils-merge': [ '1.0.1' ],
+248 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+248 silly audit   vary: [ '1.1.2' ],
+248 silly audit   yn: [ '3.1.1' ],
+248 silly audit   zod: [ '3.25.76' ],
+248 silly audit   playwright: [ '1.58.1' ],
+248 silly audit   'playwright-extra': [ '4.3.6' ],
+248 silly audit   'puppeteer-extra-plugin-stealth': [ '2.11.2' ],
+248 silly audit   'playwright-core': [ '1.58.1' ],
+248 silly audit   'puppeteer-extra-plugin': [ '3.2.3' ],
+248 silly audit   'puppeteer-extra-plugin-user-preferences': [ '2.4.1' ],
+248 silly audit   '@types/debug': [ '4.1.12' ],
+248 silly audit   'merge-deep': [ '3.0.3' ],
+248 silly audit   'arr-union': [ '3.1.0' ],
+248 silly audit   'clone-deep': [ '0.2.4' ],
+248 silly audit   'kind-of': [ '3.2.2', '2.0.1' ],
+248 silly audit   'for-own': [ '0.1.5' ],
+248 silly audit   'is-plain-object': [ '2.0.4' ],
+248 silly audit   'lazy-cache': [ '1.0.4', '0.2.7' ],
+248 silly audit   'shallow-clone': [ '0.1.2' ],
+248 silly audit   'for-in': [ '1.0.2', '0.1.8' ],
+248 silly audit   isobject: [ '3.0.1' ],
+248 silly audit   'is-buffer': [ '1.1.6' ],
+248 silly audit   deepmerge: [ '4.3.1' ],
+248 silly audit   'puppeteer-extra-plugin-user-data-dir': [ '2.4.1' ],
+248 silly audit   'fs-extra': [ '10.1.0' ],
+248 silly audit   rimraf: [ '3.0.2' ],
+248 silly audit   'graceful-fs': [ '4.2.11' ],
+248 silly audit   jsonfile: [ '6.2.0' ],
+248 silly audit   universalify: [ '2.0.1' ],
+248 silly audit   glob: [ '7.2.3' ],
+248 silly audit   'fs.realpath': [ '1.0.0' ],
+248 silly audit   inflight: [ '1.0.6' ],
+248 silly audit   once: [ '1.4.0' ],
+248 silly audit   'path-is-absolute': [ '1.0.1' ],
+248 silly audit   wrappy: [ '1.0.2' ],
+248 silly audit   'is-extendable': [ '0.1.1' ],
+248 silly audit   'mixin-object': [ '2.0.1' ]
+248 silly audit }
+249 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64
+250 silly reify mark deleted [
+250 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64'
+250 silly reify ]
+251 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64
+252 silly reify mark deleted [
+252 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64'
+252 silly reify ]
+253 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64
+254 silly reify mark deleted [
+254 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64'
+254 silly reify ]
+255 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm
+256 silly reify mark deleted [
+256 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm'
+256 silly reify ]
+257 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-darwin-x64
+258 silly reify mark deleted [
+258 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/@msgpackr-extract/msgpackr-extract-darwin-x64'
+258 silly reify ]
+259 http cache mixin-object@https://registry.npmjs.org/mixin-object/-/mixin-object-2.0.1.tgz 0ms (cache hit)
+260 http cache is-extendable@https://registry.npmjs.org/is-extendable/-/is-extendable-0.1.1.tgz 0ms (cache hit)
+261 http cache once@https://registry.npmjs.org/once/-/once-1.4.0.tgz 0ms (cache hit)
+262 http cache inflight@https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz 0ms (cache hit)
+263 http cache fs.realpath@https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz 0ms (cache hit)
+264 http cache universalify@https://registry.npmjs.org/universalify/-/universalify-2.0.1.tgz 0ms (cache hit)
+265 http cache glob@https://registry.npmjs.org/glob/-/glob-7.2.3.tgz 0ms (cache hit)
+266 http cache jsonfile@https://registry.npmjs.org/jsonfile/-/jsonfile-6.2.0.tgz 0ms (cache hit)
+267 http cache graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 0ms (cache hit)
+268 http cache path-is-absolute@https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 0ms (cache hit)
+269 http cache rimraf@https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz 0ms (cache hit)
+270 http cache fs-extra@https://registry.npmjs.org/fs-extra/-/fs-extra-10.1.0.tgz 0ms (cache hit)
+271 http cache puppeteer-extra-plugin-user-data-dir@https://registry.npmjs.org/puppeteer-extra-plugin-user-data-dir/-/puppeteer-extra-plugin-user-data-dir-2.4.1.tgz 0ms (cache hit)
+272 http cache is-buffer@https://registry.npmjs.org/is-buffer/-/is-buffer-1.1.6.tgz 0ms (cache hit)
+273 http cache deepmerge@https://registry.npmjs.org/deepmerge/-/deepmerge-4.3.1.tgz 0ms (cache hit)
+274 http cache isobject@https://registry.npmjs.org/isobject/-/isobject-3.0.1.tgz 0ms (cache hit)
+275 http cache for-in@https://registry.npmjs.org/for-in/-/for-in-1.0.2.tgz 0ms (cache hit)
+276 http cache lazy-cache@https://registry.npmjs.org/lazy-cache/-/lazy-cache-1.0.4.tgz 0ms (cache hit)
+277 http cache shallow-clone@https://registry.npmjs.org/shallow-clone/-/shallow-clone-0.1.2.tgz 0ms (cache hit)
+278 http cache is-plain-object@https://registry.npmjs.org/is-plain-object/-/is-plain-object-2.0.4.tgz 0ms (cache hit)
+279 http cache for-own@https://registry.npmjs.org/for-own/-/for-own-0.1.5.tgz 0ms (cache hit)
+280 http cache kind-of@https://registry.npmjs.org/kind-of/-/kind-of-3.2.2.tgz 0ms (cache hit)
+281 http cache clone-deep@https://registry.npmjs.org/clone-deep/-/clone-deep-0.2.4.tgz 0ms (cache hit)
+282 http cache arr-union@https://registry.npmjs.org/arr-union/-/arr-union-3.1.0.tgz 0ms (cache hit)
+283 http cache @types/debug@https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz 0ms (cache hit)
+284 http cache merge-deep@https://registry.npmjs.org/merge-deep/-/merge-deep-3.0.3.tgz 0ms (cache hit)
+285 http cache puppeteer-extra-plugin-user-preferences@https://registry.npmjs.org/puppeteer-extra-plugin-user-preferences/-/puppeteer-extra-plugin-user-preferences-2.4.1.tgz 0ms (cache hit)
+286 http cache puppeteer-extra-plugin@https://registry.npmjs.org/puppeteer-extra-plugin/-/puppeteer-extra-plugin-3.2.3.tgz 0ms (cache hit)
+287 http cache playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.58.1.tgz 0ms (cache hit)
+288 http cache puppeteer-extra-plugin-stealth@https://registry.npmjs.org/puppeteer-extra-plugin-stealth/-/puppeteer-extra-plugin-stealth-2.11.2.tgz 0ms (cache hit)
+289 http cache playwright-extra@https://registry.npmjs.org/playwright-extra/-/playwright-extra-4.3.6.tgz 0ms (cache hit)
+290 http cache playwright@https://registry.npmjs.org/playwright/-/playwright-1.58.1.tgz 0ms (cache hit)
+291 http cache wrappy@https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 0ms (cache hit)
+292 http cache for-in@https://registry.npmjs.org/for-in/-/for-in-0.1.8.tgz 0ms (cache hit)
+293 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+294 http cache lazy-cache@https://registry.npmjs.org/lazy-cache/-/lazy-cache-0.2.7.tgz 0ms (cache hit)
+295 http cache kind-of@https://registry.npmjs.org/kind-of/-/kind-of-2.0.1.tgz 0ms (cache hit)
+296 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+297 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+298 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+299 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+300 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+301 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+302 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+303 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+304 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz 0ms (cache hit)
+305 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+306 silly tarball no local data for is-extendable@https://registry.npmjs.org/is-extendable/-/is-extendable-0.1.1.tgz. Extracting by manifest.
+307 silly tarball no local data for mixin-object@https://registry.npmjs.org/mixin-object/-/mixin-object-2.0.1.tgz. Extracting by manifest.
+308 silly tarball no local data for universalify@https://registry.npmjs.org/universalify/-/universalify-2.0.1.tgz. Extracting by manifest.
+309 silly tarball no local data for inflight@https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz. Extracting by manifest.
+310 silly tarball no local data for fs.realpath@https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz. Extracting by manifest.
+311 silly tarball no local data for glob@https://registry.npmjs.org/glob/-/glob-7.2.3.tgz. Extracting by manifest.
+312 silly tarball no local data for jsonfile@https://registry.npmjs.org/jsonfile/-/jsonfile-6.2.0.tgz. Extracting by manifest.
+313 silly tarball no local data for path-is-absolute@https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz. Extracting by manifest.
+314 silly tarball no local data for fs-extra@https://registry.npmjs.org/fs-extra/-/fs-extra-10.1.0.tgz. Extracting by manifest.
+315 silly tarball no local data for rimraf@https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz. Extracting by manifest.
+316 silly tarball no local data for puppeteer-extra-plugin-user-data-dir@https://registry.npmjs.org/puppeteer-extra-plugin-user-data-dir/-/puppeteer-extra-plugin-user-data-dir-2.4.1.tgz. Extracting by manifest.
+317 silly tarball no local data for is-buffer@https://registry.npmjs.org/is-buffer/-/is-buffer-1.1.6.tgz. Extracting by manifest.
+318 silly tarball no local data for isobject@https://registry.npmjs.org/isobject/-/isobject-3.0.1.tgz. Extracting by manifest.
+319 silly tarball no local data for deepmerge@https://registry.npmjs.org/deepmerge/-/deepmerge-4.3.1.tgz. Extracting by manifest.
+320 silly tarball no local data for lazy-cache@https://registry.npmjs.org/lazy-cache/-/lazy-cache-1.0.4.tgz. Extracting by manifest.
+321 silly tarball no local data for for-in@https://registry.npmjs.org/for-in/-/for-in-1.0.2.tgz. Extracting by manifest.
+322 silly tarball no local data for is-plain-object@https://registry.npmjs.org/is-plain-object/-/is-plain-object-2.0.4.tgz. Extracting by manifest.
+323 silly tarball no local data for shallow-clone@https://registry.npmjs.org/shallow-clone/-/shallow-clone-0.1.2.tgz. Extracting by manifest.
+324 silly tarball no local data for for-own@https://registry.npmjs.org/for-own/-/for-own-0.1.5.tgz. Extracting by manifest.
+325 silly tarball no local data for kind-of@https://registry.npmjs.org/kind-of/-/kind-of-3.2.2.tgz. Extracting by manifest.
+326 silly tarball no local data for clone-deep@https://registry.npmjs.org/clone-deep/-/clone-deep-0.2.4.tgz. Extracting by manifest.
+327 silly tarball no local data for merge-deep@https://registry.npmjs.org/merge-deep/-/merge-deep-3.0.3.tgz. Extracting by manifest.
+328 silly tarball no local data for arr-union@https://registry.npmjs.org/arr-union/-/arr-union-3.1.0.tgz. Extracting by manifest.
+329 silly tarball no local data for @types/debug@https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz. Extracting by manifest.
+330 silly tarball no local data for puppeteer-extra-plugin-user-preferences@https://registry.npmjs.org/puppeteer-extra-plugin-user-preferences/-/puppeteer-extra-plugin-user-preferences-2.4.1.tgz. Extracting by manifest.
+331 silly tarball no local data for puppeteer-extra-plugin@https://registry.npmjs.org/puppeteer-extra-plugin/-/puppeteer-extra-plugin-3.2.3.tgz. Extracting by manifest.
+332 silly tarball no local data for playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.58.1.tgz. Extracting by manifest.
+333 silly tarball no local data for puppeteer-extra-plugin-stealth@https://registry.npmjs.org/puppeteer-extra-plugin-stealth/-/puppeteer-extra-plugin-stealth-2.11.2.tgz. Extracting by manifest.
+334 silly tarball no local data for playwright@https://registry.npmjs.org/playwright/-/playwright-1.58.1.tgz. Extracting by manifest.
+335 silly tarball no local data for playwright-extra@https://registry.npmjs.org/playwright-extra/-/playwright-extra-4.3.6.tgz. Extracting by manifest.
+336 silly tarball no local data for for-in@https://registry.npmjs.org/for-in/-/for-in-0.1.8.tgz. Extracting by manifest.
+337 silly tarball no local data for lazy-cache@https://registry.npmjs.org/lazy-cache/-/lazy-cache-0.2.7.tgz. Extracting by manifest.
+338 silly tarball no local data for kind-of@https://registry.npmjs.org/kind-of/-/kind-of-2.0.1.tgz. Extracting by manifest.
+339 silly tarball no local data for fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz. Extracting by manifest.
+340 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 278ms
+341 silly audit report {}
+342 http fetch GET 200 https://registry.npmjs.org/mixin-object/-/mixin-object-2.0.1.tgz 287ms (cache miss)
+343 http fetch GET 200 https://registry.npmjs.org/is-extendable/-/is-extendable-0.1.1.tgz 288ms (cache miss)
+344 http fetch GET 200 https://registry.npmjs.org/universalify/-/universalify-2.0.1.tgz 288ms (cache miss)
+345 http fetch GET 200 https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz 288ms (cache miss)
+346 warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+347 http fetch GET 200 https://registry.npmjs.org/for-own/-/for-own-0.1.5.tgz 289ms (cache miss)
+348 http fetch GET 200 https://registry.npmjs.org/lazy-cache/-/lazy-cache-1.0.4.tgz 289ms (cache miss)
+349 http fetch GET 200 https://registry.npmjs.org/shallow-clone/-/shallow-clone-0.1.2.tgz 289ms (cache miss)
+350 http fetch GET 200 https://registry.npmjs.org/for-in/-/for-in-1.0.2.tgz 289ms (cache miss)
+351 http fetch GET 200 https://registry.npmjs.org/is-plain-object/-/is-plain-object-2.0.4.tgz 290ms (cache miss)
+352 http fetch GET 200 https://registry.npmjs.org/kind-of/-/kind-of-3.2.2.tgz 290ms (cache miss)
+353 http fetch GET 200 https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz 291ms (cache miss)
+354 warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+355 http fetch GET 200 https://registry.npmjs.org/clone-deep/-/clone-deep-0.2.4.tgz 291ms (cache miss)
+356 http fetch GET 200 https://registry.npmjs.org/glob/-/glob-7.2.3.tgz 298ms (cache miss)
+357 warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+358 http fetch GET 200 https://registry.npmjs.org/merge-deep/-/merge-deep-3.0.3.tgz 297ms (cache miss)
+359 http fetch GET 200 https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz 299ms (cache miss)
+360 http fetch GET 200 https://registry.npmjs.org/arr-union/-/arr-union-3.1.0.tgz 309ms (cache miss)
+361 http fetch GET 200 https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz 309ms (cache miss)
+362 http fetch GET 200 https://registry.npmjs.org/is-buffer/-/is-buffer-1.1.6.tgz 323ms (cache miss)
+363 http fetch GET 200 https://registry.npmjs.org/isobject/-/isobject-3.0.1.tgz 324ms (cache miss)
+364 http fetch GET 200 https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 324ms (cache miss)
+365 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin-user-preferences/-/puppeteer-extra-plugin-user-preferences-2.4.1.tgz 326ms (cache miss)
+366 http fetch GET 200 https://registry.npmjs.org/jsonfile/-/jsonfile-6.2.0.tgz 329ms (cache miss)
+367 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin-user-data-dir/-/puppeteer-extra-plugin-user-data-dir-2.4.1.tgz 330ms (cache miss)
+368 http fetch GET 200 https://registry.npmjs.org/fs-extra/-/fs-extra-10.1.0.tgz 331ms (cache miss)
+369 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin/-/puppeteer-extra-plugin-3.2.3.tgz 333ms (cache miss)
+370 http fetch GET 200 https://registry.npmjs.org/deepmerge/-/deepmerge-4.3.1.tgz 372ms (cache miss)
+371 http fetch GET 200 https://registry.npmjs.org/for-in/-/for-in-0.1.8.tgz 372ms (cache miss)
+372 http fetch GET 200 https://registry.npmjs.org/lazy-cache/-/lazy-cache-0.2.7.tgz 396ms (cache miss)
+373 http fetch GET 200 https://registry.npmjs.org/kind-of/-/kind-of-2.0.1.tgz 406ms (cache miss)
+374 http fetch GET 200 https://registry.npmjs.org/playwright-extra/-/playwright-extra-4.3.6.tgz 408ms (cache miss)
+375 http fetch GET 200 https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz 408ms (cache miss)
+376 http fetch GET 200 https://registry.npmjs.org/puppeteer-extra-plugin-stealth/-/puppeteer-extra-plugin-stealth-2.11.2.tgz 412ms (cache miss)
+377 http fetch GET 200 https://registry.npmjs.org/playwright/-/playwright-1.58.1.tgz 548ms (cache miss)
+378 http fetch GET 200 https://registry.npmjs.org/playwright-core/-/playwright-core-1.58.1.tgz 852ms (cache miss)
+379 info run fsevents@2.3.2 install node_modules/playwright/node_modules/fsevents node-gyp rebuild
+380 info run fsevents@2.3.2 install { code: 1, signal: null }
+381 verbose reify failed optional dependency /Applications/Shadow Operator/prospecting-api/node_modules/playwright/node_modules/fsevents
+382 silly reify mark deleted [
+382 silly reify   '/Applications/Shadow Operator/prospecting-api/node_modules/playwright/node_modules/fsevents'
+382 silly reify ]
+383 silly ADD node_modules/mixin-object
+384 silly ADD node_modules/mixin-object/node_modules/for-in
+385 silly ADD node_modules/is-extendable
+386 silly ADD node_modules/wrappy
+387 silly ADD node_modules/path-is-absolute
+388 silly ADD node_modules/once
+389 silly ADD node_modules/inflight
+390 silly ADD node_modules/fs.realpath
+391 silly ADD node_modules/glob
+392 silly ADD node_modules/universalify
+393 silly ADD node_modules/jsonfile
+394 silly ADD node_modules/graceful-fs
+395 silly ADD node_modules/rimraf
+396 silly ADD node_modules/fs-extra
+397 silly ADD node_modules/puppeteer-extra-plugin-user-data-dir
+398 silly ADD node_modules/puppeteer-extra-plugin-user-data-dir/node_modules/ms
+399 silly ADD node_modules/puppeteer-extra-plugin-user-data-dir/node_modules/debug
+400 silly ADD node_modules/deepmerge
+401 silly ADD node_modules/is-buffer
+402 silly ADD node_modules/isobject
+403 silly ADD node_modules/for-in
+404 silly ADD node_modules/shallow-clone
+405 silly ADD node_modules/shallow-clone/node_modules/lazy-cache
+406 silly ADD node_modules/shallow-clone/node_modules/kind-of
+407 silly ADD node_modules/lazy-cache
+408 silly ADD node_modules/is-plain-object
+409 silly ADD node_modules/for-own
+410 silly ADD node_modules/kind-of
+411 silly ADD node_modules/clone-deep
+412 silly ADD node_modules/arr-union
+413 silly ADD node_modules/merge-deep
+414 silly ADD node_modules/@types/debug
+415 silly ADD node_modules/puppeteer-extra-plugin-user-preferences
+416 silly ADD node_modules/puppeteer-extra-plugin-user-preferences/node_modules/ms
+417 silly ADD node_modules/puppeteer-extra-plugin-user-preferences/node_modules/debug
+418 silly ADD node_modules/puppeteer-extra-plugin
+419 silly ADD node_modules/puppeteer-extra-plugin/node_modules/ms
+420 silly ADD node_modules/puppeteer-extra-plugin/node_modules/debug
+421 silly ADD node_modules/playwright-core
+422 silly ADD node_modules/puppeteer-extra-plugin-stealth
+423 silly ADD node_modules/puppeteer-extra-plugin-stealth/node_modules/ms
+424 silly ADD node_modules/puppeteer-extra-plugin-stealth/node_modules/debug
+425 silly ADD node_modules/playwright-extra
+426 silly ADD node_modules/playwright-extra/node_modules/ms
+427 silly ADD node_modules/playwright-extra/node_modules/debug
+428 silly ADD node_modules/playwright
+429 silly ADD
+430 silly ADD
+431 silly ADD
+432 silly ADD
+433 silly ADD
+434 silly ADD
+435 verbose cwd /Applications/Shadow Operator/prospecting-api
+436 verbose os Darwin 24.1.0
+437 verbose node v22.14.0
+438 verbose npm  v10.9.2
+439 verbose exit 0
+440 info ok

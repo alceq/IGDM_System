@@ -1,0 +1,127 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// ===========================================
+// USER MODEL
+// ===========================================
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  name      String?
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  campaigns Campaign[]
+
+  @@map("users")
+}
+
+// ===========================================
+// CAMPAIGN MODEL
+// ===========================================
+
+model Campaign {
+  id        String   @id @default(cuid())
+  name      String
+  status    Status   @default(DRAFT)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  userId String @map("user_id")
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  sequence Step[]
+  leads    Lead[]
+
+  @@map("campaigns")
+}
+
+enum Status {
+  DRAFT
+  RUNNING
+  PAUSED
+  COMPLETED
+}
+
+// ===========================================
+// STEP MODEL (Message Sequence)
+// ===========================================
+
+model Step {
+  id         String   @id @default(cuid())
+  order      Int      // Order in the sequence (1, 2, 3...)
+  message    String   // Message template
+  delay      Int      // Delay in hours before this step
+  campaignId String   @map("campaign_id")
+  campaign   Campaign @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+
+  @@map("steps")
+}
+
+// ===========================================
+// LEAD MODEL
+// ===========================================
+
+model Lead {
+  id         String     @id @default(cuid())
+  profileUrl String     @unique @map("profile_url")
+  name       String
+  status     LeadStatus @default(PENDING)
+  createdAt  DateTime   @default(now()) @map("created_at")
+  updatedAt  DateTime   @updatedAt @map("updated_at")
+
+  campaignId String   @map("campaign_id")
+  campaign   Campaign @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+
+  @@map("leads")
+}
+
+enum LeadStatus {
+  PENDING
+  CONNECTED
+  REPLIED
+  FAILED
+}
+
+// ===========================================
+// SECURITY & AUDIT MODELS (Mercury CRM)
+// ===========================================
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  action    String
+  entity    String   // e.g. "Campaign", "User"
+  entityId  String   @map("entity_id")
+  userId    String?  @map("user_id")
+  metadata  Json?
+  ipAddress String?  @map("ip_address")
+  userAgent String?  @map("user_agent")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([entity, entityId])
+  @@index([userId])
+  @@map("audit_logs")
+}
+
+model EncryptedCredential {
+  id        String   @id @default(cuid())
+  key       String   // Reference key (e.g. "INSTAGRAM_PASSWORD")
+  value     String   // Encrypted value (ciphertext)
+  version   Int      @default(1)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@unique([key, version])
+  @@map("encrypted_credentials")
+}

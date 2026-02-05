@@ -1,0 +1,12 @@
+[
+  {
+    "name": "test_cookie",
+    "value": "test_value",
+    "domain": "example.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

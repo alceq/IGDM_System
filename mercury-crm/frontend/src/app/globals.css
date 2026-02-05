@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Hacker Theme (Default) */
+        --background: 0 0% 0%;
+        /* Pure Black */
+        --foreground: 0 0% 90%;
+        /* Off-White Text */
+
+        --card: 0 0% 5%;
+        /* Very Dark Grey */
+        --card-foreground: 0 0% 90%;
+
+        --popover: 0 0% 5%;
+        --popover-foreground: 0 0% 90%;
+
+        --primary: 0 100% 50%;
+        /* Neon Red */
+        --primary-foreground: 0 0% 100%;
+
+        --secondary: 0 0% 10%;
+        /* Dark Grey */
+        --secondary-foreground: 0 0% 90%;
+
+        --muted: 0 0% 15%;
+        --muted-foreground: 0 0% 60%;
+
+        --accent: 0 100% 50%;
+        /* Red Accent */
+        --accent-foreground: 0 0% 100%;
+
+        --destructive: 0 100% 50%;
+        --destructive-foreground: 0 0% 100%;
+
+        --border: 0 0% 20%;
+        --input: 0 0% 20%;
+        --ring: 0 100% 50%;
+
+        --radius: 0rem;
+        /* Sharp corners for hacker look */
+    }
+
+    .dark {
+        --background: 0 0% 0%;
+        --foreground: 0 0% 90%;
+
+        --card: 0 0% 5%;
+        --card-foreground: 0 0% 90%;
+
+        --popover: 0 0% 5%;
+        --popover-foreground: 0 0% 90%;
+
+        --primary: 0 100% 50%;
+        --primary-foreground: 0 0% 100%;
+
+        --secondary: 0 0% 10%;
+        --secondary-foreground: 0 0% 90%;
+
+        --muted: 0 0% 15%;
+        --muted-foreground: 0 0% 60%;
+
+        --accent: 0 100% 50%;
+        --accent-foreground: 0 0% 100%;
+
+        --destructive: 0 100% 50%;
+        --destructive-foreground: 0 0% 100%;
+
+        --border: 0 0% 20%;
+        --input: 0 0% 20%;
+        --ring: 0 100% 50%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
